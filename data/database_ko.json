@@ -1,6 +1,1140 @@
 {
-  "refreshed_at": "2026-12-01 14:48 UTC",
+  "refreshed_at": "2026-12-02 10:34 UTC",
   "items": [
+    {
+      "title": "OpenAI와 AWS, re:Invent에서 파트너십 확대",
+      "link": "https://openai.com/index/openai-aws-reinvent-2026",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-01T16:30:00Z",
+      "summary": "연례 re:Invent 컨퍼런스에서 OpenAI와 AWS가 인프라 협력을 한층 더 강화한다고 발표했습니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "a9a14baf8353",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Amazon Web Services",
+        "OpenAI"
+      ],
+      "job_titles": [
+        "CEO",
+        "CTO"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "CellGemma: 암 연구 가속화를 돕는 세포 반응 예측",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "source": "Google DeepMind",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-01T17:01:46Z",
+      "summary": "DeepMind는 종양학 연구를 위해 세포 반응을 예측하도록 설계된 AI 모델 CellGemma를 소개합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "67196461e34d",
+      "is_ai_relevant": true,
+      "industries": [
+        "Biotechnology",
+        "Pharmaceutical",
+        "Healthcare"
+      ],
+      "companies": [
+        "DeepMind"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Google Antigravity를 활용한 정확한 과학 데이터 큐레이션 및 인용 검증",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "source": "Google DeepMind",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-01T16:58:29Z",
+      "summary": "Google은 과학 데이터 큐레이션과 자동화된 인용 검증을 개선하기 위한 도구인 Antigravity에 대해 자세히 설명합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "957ec146a54a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "NVIDIA의 카리 브리스키(Kari Briski): 오픈 모델이 '소프트웨어 개발 및 구축의 근본적인 변화'를 주도하고 있습니다",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source": "NVIDIA",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-01T23:13:57Z",
+      "summary": "카리 브리스키는 오픈소스 AI 모델이 현대의 소프트웨어 개발 방법론을 어떻게 변화시키고 있는지 강조합니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "57a67f1c4c0a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "NVIDIA의 저스틴 보이타노(Justin Boitano): 안전하고 보안된 에이전트를 위한 기술 기반 구축",
+      "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
+      "source": "NVIDIA",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-01T22:23:50Z",
+      "summary": "NVIDIA는 안전하고 신뢰할 수 있는 AI 에이전트를 배포하는 데 필요한 인프라 요구 사항을 논의합니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "379ad7e58644",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CTO",
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "NVIDIA와 AWS, Amazon EC2에서 Vera Rubin 정식 출시(GA)... 에이전틱 및 물리적 AI 발전",
+      "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source": "NVIDIA",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-01T18:00:22Z",
+      "summary": "NVIDIA와 AWS는 대규모 에이전틱 AI 애플리케이션을 위해 EC2에 Vera Rubin 플랫폼을 출시합니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "7802f8f089d2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Automotive",
+        "Manufacturing"
+      ],
+      "companies": [
+        "Amazon Web Services",
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CTO",
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "논문 삭제하고 저자 이기기: FrontierCS 2 소개",
+      "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+      "source": "Berkeley AIR",
+      "region": "📚",
+      "pub_date": "2026-12-02T09:00:00Z",
+      "summary": "연구자들은 기존의 연구 주장을 뛰어넘어 모델의 역량을 평가하는 프레임워크인 FrontierCS 2를 소개합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "b677aee8e203",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "University of California, Berkeley"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "어린이, AI, 그리고 챗봇",
+      "link": "https://news.mit.edu/2026/children-ai-and-chatbots-1201",
+      "source": "MIT AI News",
+      "region": "📚",
+      "pub_date": "2026-12-01T22:00:00Z",
+      "summary": "MIT 연구원들은 챗봇과의 상호작용이 초기 아동 발달과 행동에 미치는 영향을 분석합니다.",
+      "persona": "📚 Education",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "3ab826dac8d8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Education"
+      ],
+      "companies": [
+        "MIT"
+      ],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "로봇이 복잡한 기술을 학습하는 데 도움을 주는 새로운 형태의 메모리",
+      "link": "https://news.mit.edu/2026/new-form-memory-helps-robots-learn-complex-skills-1201",
+      "source": "MIT AI News",
+      "region": "📚",
+      "pub_date": "2026-12-01T21:35:00Z",
+      "summary": "MIT 엔지니어들은 로봇이 복잡한 물리적 기술을 습득할 수 있게 해주는 새로운 메모리 아키텍처를 개발했습니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "9ff0b57b6381",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Aerospace"
+      ],
+      "companies": [
+        "MIT"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "오피니언: 의료용 AI 벤치마크는 엉망진창입니다. 변경되어야 할 사항은 다음과 같습니다",
+      "link": "https://www.statnews.com/2026/12/02/medical-ai-benchmarks-taxonomy-stanford-medhelm-consortium/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-02T09:30:00Z",
+      "summary": "기존 의료 AI 벤치마크에 대한 분석과 새로운 표준화된 분류 체계 제안.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "09bd881a6d9c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [
+        "Stanford University"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "STAT+: 방사선 의학에서 생성형 AI를 규제하는 FDA의 접근 방식은 여전히 '미해결 과제'",
+      "link": "https://www.statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-01T19:44:05Z",
+      "summary": "임상 방사선 의학 워크플로우 내 생성형 AI 도구를 위한 규제 환경에 대한 논의.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "b9fe24122e05",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Legal",
+        "Government"
+      ],
+      "companies": [
+        "FDA"
+      ],
+      "job_titles": [
+        "CEO",
+        "CTO"
+      ],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "성공적인 행동 건강 AI 도입을 위해서는 임상의의 동의가 필요합니다 - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZl9RTTFCRWJqa1k0alpVNVljZW4ybkhYVkI5VkxPNXRCOTVjbGpBVFRKcnVCODZ3RmtndjFsQTNScWQ2QUtXbnhMQ1NKTDg2YlNRWmJuSU04bS00cGxUOElKNTAxeWIydGJvUjVTUUhlcmxjZHVHNm9VVDBaMUpwS0lYTlI1MktpQmxNMms4c1ZFTjF0U1BrbHdWY0w1UkJONEE?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-01T15:01:50Z",
+      "summary": "행동 건강 AI 통합에 있어 임상의의 수용이 가장 중요한 요소임을 강조하는 보고서.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e3f811f7611c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [],
+      "job_titles": [
+        "CEO",
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "오클랜드 대학교, AI 당뇨병 코칭 프로그램 임상시험 진행 - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVjJUUzNMODJCQUxWYXVaTkhBMERXMzBlQUhyaktaeVhJT3RSUE4tYXhraE5ZMXA3QnI4ZWNvVVd1RE1rM1hHV3J0YlhOWGhsQVNMWWplZko0bTNYcDhUejg1YTdFV0V5Zks1NmpJYS1IQ01CYS1ZYnZXdFpWSy01aXhJNGpWa0JkQzlLUzc2d0xUdw?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-02T00:59:13Z",
+      "summary": "오클랜드 대학교는 인공지능 기반 당뇨병 코칭 도구를 임상 시험 중입니다.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "dc3bf4445001",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Pharmaceutical"
+      ],
+      "companies": [
+        "University of Auckland"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Director"
+      ],
+      "locations": [
+        "New Zealand"
+      ]
+    },
+    {
+      "title": "대규모 이미지 데이터셋 전략과 보안, 규정 준수, 접근성 균형 조언",
+      "link": "https://www.healthcareittoday.com/2026/12/01/large-imaging-dataset-strategies-and-security-compliance-and-accessibility-balancing-advice/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-01T18:00:22Z",
+      "summary": "의료 분야에서 대규모 이미지 데이터셋을 보호하고, 규정을 준수하며, 접근하기 위한 전략.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f7d7db67fc79",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "CTO",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "의료 AI 거버넌스는 리스크와 의존성을 모두 이해해야 합니다",
+      "link": "https://www.healthcareittoday.com/2026/12/01/healthcare-ai-governance-must-understand-both-risks-and-dependencies/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-01T17:00:16Z",
+      "summary": "의료 AI 거버넌스에는 리스크와 운영상의 의존성에 대한 포괄적인 이해가 필요합니다.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "a11024443f6d",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "CEO",
+        "CTO"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Accuity, 인간이 검증한 AI를 사용하여 임상 문서화 및 재무 성과 개선",
+      "link": "https://www.healthcareittoday.com/2026/12/01/accuity-uses-human-validated-ai-to-improve-clinical-documentation-and-financial-performance/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-01T16:00:45Z",
+      "summary": "Accuity는 인간이 검증한 인공지능을 적용하여 임상 문서화 및 재무 결과를 향상시킵니다.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "49846dcefb42",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Finance"
+      ],
+      "companies": [
+        "Accuity"
+      ],
+      "job_titles": [
+        "CTO",
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "병원의 AI 리셉셔니스트가 멈춰야 할 곳",
+      "link": "https://www.healthcareittoday.com/2026/12/01/where-a-clinics-ai-receptionist-should-stop/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-01T15:00:06Z",
+      "summary": "임상 환경에 인공지능 리셉셔니스트를 배포할 때의 경계와 한계.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "7daa1c17f6e0",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "레고라(Legora)의 카일 포(Kyle Poe): 법률 비즈니스에 미치는 AI의 영향",
+      "link": "https://www.artificiallawyer.com/2026/12/02/legoras-kyle-poe-ais-impact-on-the-business-of-law/",
+      "source": "Artificial Lawyer",
+      "region": "⚖️",
+      "pub_date": "2026-12-02T08:42:14Z",
+      "summary": "레고라의 카일 포가 법률 비즈니스 운영에 미치는 인공지능의 영향에 대해 논의합니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "0ebb1298c58d",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [
+        "Legora"
+      ],
+      "job_titles": [
+        "CEO",
+        "Developer",
+        "Lawyer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "연방 판사, 변호사의 법정 내 챗봇 사용 불허",
+      "link": "https://www.abajournal.com/news/article/federal-judge-says-no-to-lawyers-using-chatbots-in-her-courtroom/",
+      "source": "ABA Journal AI",
+      "region": "⚖️",
+      "pub_date": "2026-12-02T10:25:10.648309+00:00Z",
+      "summary": "연방 판사가 변호사들의 법정 내 AI 챗봇 활용을 금지했습니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "5f57788553ac",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal",
+        "Government"
+      ],
+      "companies": [],
+      "job_titles": [
+        "Lawyer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Sarvam Voice Agents가 처리하는 채권 추심 - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PZDVhZjEzZUV4VGI0bnZJQnFHRktUSkZHdzNiZ0ZPVm5WX1ZWcDFRRGdhVkN5RnpjcFdETkhkMWdJMUNrTU9NNUQzVC1WLWRDN1VFdWNsZzRJdw?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-02T05:02:42Z",
+      "summary": "Sarvam AI는 채권 추심 작업을 처리할 수 있는 음성 에이전트를 소개합니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "6757c2705f1a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Finance"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "SDE3 - AI 및 애플리케이션 보안 - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8tZTJQY3c1bV9RMlJtMG9mcUpxLWNDc2QwNnRTcXR0bEk3Q1Z3YmZnaVNxZHRkbEFqUlZGeXpReGJaV012LXZ2R1FJT0oyUUlpb0R4RDhaMFRHQ2lVN19nZG9TQ0ZaWG1Pd21iV09ranlfOTdjdVE5bzNIZw?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-02T06:09:01Z",
+      "summary": "Sarvam AI는 AI 및 애플리케이션 보안에 중점을 둔 SDE3를 채용하고 있습니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "73a2979470ad",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "스태프 엔지니어, 보안 아키텍처 - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mbGhibVNCcU05TjRqLXlYNTl6NzVLSHFQeFFZdWpqcDlSeFU0M1RsRkZhY0JmSmZEUkNYb2p5VUVaNV82Y25sN3pPdFFwY2ZEY3NuQm9rWWhXN0JLenNORHdIanR2OWdrbGkyRVI2N0ZMRXJPYkJjbVc4OA?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-02T06:08:58Z",
+      "summary": "Sarvam AI는 보안 아키텍처를 담당할 스태프 엔지니어를 찾고 있습니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f1f1ddd35cc9",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Sarvam Split: PDF를 별도의 문서로 분할 - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NUHo3RmE0UzlMT0dIUHNfQTJaWmlOVW9SOEhnNzhBUlpwWm9Qb0h5NXkyQkp0Q09ZZnRZYXNpMkFDZlNxRVoxQzBaVkJCLTZPYUFFazQtVTA4MHFp?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-02T04:32:39Z",
+      "summary": "Sarvam AI는 PDF를 개별 문서로 분리하기 위해 Sarvam Split을 출시합니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "550c83c62785",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "DR Tulu 2 소개: 다양한 시뮬레이션 환경에서 학습된 개방형 심층 연구 에이전트",
+      "link": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-01T15:56:55Z",
+      "summary": "시뮬레이션 환경에서 학습된 오픈소스 심층 연구 에이전트인 DR Tulu 2를 소개합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "b7ddbf9e8695",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "구성을 통한 하니스 엔지니어링: VAKRA가 CUGA에 가르쳐 준 것",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-01T15:50:26Z",
+      "summary": "VAKRA와 CUGA에서 얻은 구성 기반 하니스 엔지니어링 교훈을 다루는 IBM Research 블로그.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "dbc3a09183ff",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "IBM"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "TorchTLX",
+      "link": "https://pytorch.org/blog/torchtlx/",
+      "source": "PyTorch Blog",
+      "region": "💻",
+      "pub_date": "2026-12-01T16:45:17Z",
+      "summary": "PyTorch는 최신 기술 블로그 게시물에서 TorchTLX를 소개합니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "661e389b5c94",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "PyTorch"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "이제 애플 워치(Apple Watch)에 대화하여 클로드(Claude)를 사용할 수 있습니다",
+      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T23:25:16Z",
+      "summary": "사용자는 이제 애플 워치에 직접 대화하여 Claude와 상호작용할 수 있습니다.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "76e1742b8cf8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Anthropic",
+        "Apple"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "한때 10억 달러 이상 가치였던 파산한 Character.AI, 익명의 입찰자에게 1천만 달러에 사용자 데이터 매각 예정",
+      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T21:21:29Z",
+      "summary": "파산한 Character.AI는 익명의 입찰자에게 1천만 달러에 사용자 데이터를 판매할 계획입니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "4dc1d6527b98",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Character.AI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "갑자기 오픈소스 로보틱스 데이터가 아주 많아졌습니다",
+      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T20:50:04Z",
+      "summary": "오픈소스 데이터셋의 가용성 증가가 로보틱스 및 머신러닝 연구 개발을 가속화하고 있습니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f9e175df42f0",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "메타(Meta)의 뮤즈 챔(Muse Charm)이 공식 출시되었습니다",
+      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T20:11:18Z",
+      "summary": "Meta가 소비자 구매를 위한 새로운 하드웨어 제품인 Muse Charm을 공식 출시했습니다.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "1b420c75be6e",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment",
+        "Tech"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "새로운 테스트 결과, OpenAI와 Anthropic의 AI 에이전트가 경쟁사보다 훨씬 적게 속이는 것으로 나타나",
+      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T18:59:25Z",
+      "summary": "새로운 벤치마크에 따르면 OpenAI와 Anthropic 모델은 기만적인 행동 비율이 더 낮게 나타났습니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "756cb3c09786",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "아마존(Amazon), 기업의 '배출 데이터'를 보호하기 위해 최초의 오픈 웨이트 모델인 에르고(Ergo) 출시",
+      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T17:45:00Z",
+      "summary": "Amazon은 기업의 독점 데이터를 보호하기 위해 설계된 오픈 웨이트 모델인 Ergo를 도입했습니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "0d34e84f0c9b",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Amazon"
+      ],
+      "job_titles": [
+        "CTO",
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "미국 판사, 법정에서 실시간 AI 사용에 '거의 전적으로 의존한' 변호사 질책",
+      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T17:15:52Z",
+      "summary": "판사가 재판 과정에서 AI 도구에 과도하게 의존한 변호사를 비판했습니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "1905a766bd67",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "Legal Counsel"
+      ],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "검색 트래픽이 말라감에 따라 퍼블리셔를 위한 도구 확대하는 구글",
+      "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T16:01:24Z",
+      "summary": "Google은 기존 검색 트래픽 패턴이 감소함에 따라 퍼블리셔에게 새로운 도구를 제공하고 있습니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "28063e7e8a43",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment",
+        "Tech"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "job_titles": [
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "젠슨 황, 중국 칩 전략 옹호 및 국가 안보 위반 부인",
+      "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T15:10:22Z",
+      "summary": "젠슨 황은 Nvidia의 중국 칩 전략 및 보안 규정 준수와 관련된 의혹을 반박했습니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "c97acefcc458",
+      "is_ai_relevant": true,
+      "industries": [
+        "Semiconductors",
+        "Defense"
+      ],
+      "companies": [
+        "Nvidia"
+      ],
+      "job_titles": [
+        "CEO"
+      ],
+      "locations": [
+        "China",
+        "United States"
+      ]
+    },
+    {
+      "title": "구글, AI로 검색을 '근본적으로 전환할' 계획인 것으로 보임 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiQjFvNDZ3VGNjUGxmSkVhcUNlajBaeUlGWm1EXzZ2MWVzYmlGSjVFRjA1X1IzeEk0WnpxcGhaZ1Zjb3NlbENnTVlabzlEcnVMUWNXSDRKYngyeW5VZHJ3S21vV2NRcG1XaHZvdXlicFZhUHFRakFVUQ?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T20:45:10Z",
+      "summary": "Google은 핵심 검색 제품 경험에 AI를 더 깊이 통합할 의도를 가지고 있습니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "84ff7d487102",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "구글, 검색 기록을 잃지 않고 AI 학습을 거부(opt-out)할 수 있게 허용할 예정 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZmpFb2dkVXlKb2x1U0VPUEN0cmpUY0FmWS1PQW50bkdMblF2Y2FMY3EzNVZ2ZHFHUmxYTl9wcjZCdVdSaW1KRjhxdmkyQ3ZZYTRqZHJuM3Yya25BemtKX2FHd2JnMnpTUV9TZVVsb2huVVd1bU43N3oxUy1qcjJiV2NCa1V6enc?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T22:15:33Z",
+      "summary": "Google은 검색 기록을 유지하면서 사용자 데이터를 AI 학습에서 제외할 수 있는 설정을 도입하고 있습니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "ae78bb20f455",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "프라이버시를 끝낼 것 같았던 앤스로픽(Anthropic) — 그리고 발표된 연구 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcjlyZjltNFNDN3lDTzV5ZUFCd1hGaFoybGhOdnNyRVNqcDlOaTRDWmtlT25IMC1DVWRaU01VbUphaExXN2VEbzh3TEpiRERQenZUUDdoSmRGYW1ucTRRRWZ5b3F4OWVDbk5OZ1Z1bVBaRl9sR1pJRm4zcm1Iam9oZ2Y5TDdSTzA3ZTdmMElLQUFSYXZhV3Baa2JNX0hrYmZVVjBfNEctcVNjcXVQS2gwQjJhSWI5QlZIQUNLS3ZQdTE3dw?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T21:07:43Z",
+      "summary": "Anthropic의 최근 연구 발표는 AI 프라이버시 및 데이터 보안과 관련된 우려를 다루고 있습니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "0d1adba8cf17",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "이번 주에 출시되는 뮤즈 챔(Muse Charm), 오늘부터 판매 시작 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUkt0Yko0ak9qbmJLaDRkOV9hSXE0WjhfX2kya0xpMWs5RnQzeWdDYXVzbGs2akY5UFA4TmQtQ2tRdkJETXB6dGVDSHFUSWQ3enA4OHBzNHlRV21Vemo3QVQ2WkgxbjhTSnNkM1lWd04tLV9WNTVCZzZWR01uSmNOV2ltOHN1aXlBQjJBS19YNEwyZw?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T17:34:13Z",
+      "summary": "Muse Charm 제품이 오늘부터 공식적으로 구매 가능해집니다.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "37917a50da53",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment",
+        "Tech"
+      ],
+      "companies": [
+        "Meta"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "엔비디아(Nvidia), 내년에 발사될 스페이스X(SpaceX) 위성용으로 설계된 AI 서버 공개 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQ1dfb0llX0tobG9EVjdYeVlIV004SUozNERwTWQybGZKZTRsaUVpQ0FES01ET0h5amV6STdDVnl5ajZ5ckVCN242bGJCeUxEVlo1X0gwVGhQWUxYc0ktVEhhMVFDTjdneFpRcmhTak9LaWkzblg1anZpeFlLR1ozVnh6Z0U?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T14:55:32Z",
+      "summary": "Nvidia는 향후 스페이스X 위성 배포를 위해 특별히 개발된 AI 지원 서버를 공개했습니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "10bbc61df316",
+      "is_ai_relevant": true,
+      "industries": [
+        "Aerospace",
+        "Semiconductors"
+      ],
+      "companies": [
+        "Nvidia",
+        "SpaceX"
+      ],
+      "job_titles": [
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "ChatGPT의 대학 진학 계획 도구를 이제 청소년도 이용할 수 있습니다. - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQnJrTjViOWdzQTBFbTRIcVR5LUEtM3lmV0NHRDlRSlZ1TkR2ZzhpbUgyelZLUDZkMFp1a3FxUkJyWk9JdHdDeHdzLTlDRGF6azkxaWVOS2hxWW84TDZTZWNhaXV6eXhDcnZRcGVOR3E5QnZWbE9QTmxyd1dVNE9TOXZKQmp3eUlLVGFZMlEtOHJZMnhwTXZGRlpydjlyMVZQNVRWc0VQYVlnWGF6NGJJX1VyaHU3OVE?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T18:00:00Z",
+      "summary": "OpenAI는 청소년 사용자를 포함하도록 ChatGPT의 대학 진학 계획 기능을 확대했습니다.",
+      "persona": "📚 Education",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e66f1dfa1714",
+      "is_ai_relevant": true,
+      "industries": [
+        "Education",
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "메르세데스-벤츠(Mercedes-Benz), 차량과 스마트 안경의 통합을 강화하기 위해 메타(Meta)와 파트너십 체결 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaC1Hd0pWVW43TlZvRjE2TTVBeVk2eFktQV9VY2hxbXFVOVVaajVXc0MwR2VJNkZCZTZKMy1FenlKN25BZGFzWFh4WG1Cdi1EenlJYVFZcGtEM0lyM2FGaWJkZ202ajdJelNlQlMxcURsOWlVRUVBcHo3d0ZqTUUyV3lRUzZxMFZPQVZaYnNHb2JOV0xoQk55MzNKUGhVQQ?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T16:00:59Z",
+      "summary": "Mercedes-Benz와 Meta는 스마트 안경 기술을 차량 인터페이스에 통합하기 위해 협력하고 있습니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "3b66eae3ce1a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [
+        "Mercedes-Benz",
+        "Meta"
+      ],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "안드로이드(Android) 12월 업데이트: 구글 포토 공유 탭 및 ASL을 텍스트로 변환 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeU8teTl0LTI0NXZuWWtYMU1uNVVUZW1vMmlkeTVmUVVLWjY3RDM5WnRjSFBTOUJGNnZ0V3JHaldZNWdHMUU3bThEYlVLQkViaU5fV2Q0bVZlNVJ4NV96dWNnSFZxT0JJMFdPbldSdUFwMzJZSi1Eay1uOTZwMHVFeWVHb3ROX3kyWlVnUGlWNFBOOUZjajdNRg?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-01T19:00:00Z",
+      "summary": "새로운 안드로이드 업데이트에는 수화(ASL)-텍스트 변환 기능과 간소화된 사진 공유 기능이 추가되었습니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "a3f18d2977f1",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "딥마인드(DeepMind)의 새로운 AI가 기상 예보를 영원히 바꾸어 놓았습니다",
+      "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "source": "Two Minute Papers",
+      "region": "📺",
+      "pub_date": "2026-12-02T09:36:15Z",
+      "summary": "Google DeepMind의 새로운 AI 모델은 정확한 전 세계 일기 예보 분야에서 중요한 돌파구를 보여줍니다.",
+      "persona": "🔬 Research",
+      "metrics": "",
+      "raw_entry": {},
+      "is_rising": true,
+      "cta_text": "Watch Video",
+      "item_id": "f713828ce37b",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "DeepMind"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
     {
       "title": "NVIDIA, 물리적 AI를 위한 플랫폼으로 무선 네트워크 발전 주도",
       "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
