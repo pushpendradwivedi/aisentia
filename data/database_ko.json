@@ -1,6 +1,933 @@
 {
-  "refreshed_at": "2026-12-08 10:11 UTC",
+  "refreshed_at": "2026-12-08 23:27 UTC",
   "items": [
+    {
+      "title": "치명적 취약점에 대한 조율된 대응 확장",
+      "link": "https://openai.com/index/vulnerability-response-with-ai",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T18:00:00Z",
+      "summary": "OpenAI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "87fce9454cc6"
+    },
+    {
+      "title": "Perplexity, Codex 및 Daybreak를 활용해 AI 검색 구축 및 보안 강화",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T08:00:00Z",
+      "summary": "OpenAI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "0fa0ab410cdf"
+    },
+    {
+      "title": "Millennium, OpenAI 모델 및 전문 지식에 대한 접근성 확대",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T05:00:00Z",
+      "summary": "OpenAI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "2c296e290319"
+    },
+    {
+      "title": "최고의 이미지 모델인 Nano Banana 3로 검색에서 이미지 생성 및 편집",
+      "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "source": "Google AI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T17:00:00Z",
+      "summary": "Google AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "fc74bcb569eb"
+    },
+    {
+      "title": "Google Analytics의 Ask Advisor를 통해 2027년 계획 수립 전 2026년 성과 확인하기",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+      "source": "Google AI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T17:00:00Z",
+      "summary": "Google AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "2baa29c64fd8"
+    },
+    {
+      "title": "Nano Banana 3, 이미지에 정밀한 크리에이티브 제어 기능 제공",
+      "link": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+      "source": "Google DeepMind",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T14:20:38Z",
+      "summary": "Google DeepMind의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e0cb1f552c0d"
+    },
+    {
+      "title": "Claude를 활용해 공개 망원경 데이터에서 새로운 왜소행성 후보 발견 - Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5",
+      "source": "Anthropic",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T21:20:34Z",
+      "summary": "Anthropic의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "a66b2edd28a7"
+    },
+    {
+      "title": "Perplexity Computer, NVIDIA 가속 컴퓨팅으로 구동되어 NVIDIA의 생산성 향상",
+      "link": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
+      "source": "NVIDIA",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T16:12:03Z",
+      "summary": "NVIDIA의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "1749a4ff601a"
+    },
+    {
+      "title": "Amazon EC2 P6-B200에서 실시간 월드 모델 추론을 향한 Odyssey의 여정",
+      "link": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
+      "source": "AWS AI Blog",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T21:36:23Z",
+      "summary": "AWS AI Blog의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "ca8bd10501a5"
+    },
+    {
+      "title": "새로운 Amazon Transcribe 동기식 API로 몇 초 만에 자막 데이터 받기",
+      "link": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
+      "source": "AWS AI Blog",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T21:31:51Z",
+      "summary": "AWS AI Blog의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "6ab9dd6a7fff"
+    },
+    {
+      "title": "CentralSquare가 AI 기반 개발을 통해 소프트웨어를 구축하고 테스트하는 방법",
+      "link": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
+      "source": "AWS AI Blog",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T19:52:51Z",
+      "summary": "AWS AI Blog의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "9e08a1b8c0c8"
+    },
+    {
+      "title": "Amazon Bedrock AgentCore 런타임에서 Strands Box를 사용해 계층화되고 정책으로 관리되는 격리 환경에서 AI 에이전트 배포",
+      "link": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
+      "source": "AWS AI Blog",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-08T19:17:05Z",
+      "summary": "AWS AI Blog의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "0d7684a97888"
+    },
+    {
+      "title": "데이터 센터가 우주에서도 감지할 수 있는 오염을 발생시킬 수 있음을 MIT 연구진이 발견",
+      "link": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
+      "source": "MIT AI News",
+      "region": "📚",
+      "pub_date": "2026-12-09T19:20:00Z",
+      "summary": "MIT AI News의 최신 소식.",
+      "persona": "📚 Education",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "049f609efbee"
+    },
+    {
+      "title": "MIT, 물리학의 미래를 논의하기 위해 제1회 Leinweber Physics 박사후 연구원 연례 모임 개최",
+      "link": "https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208",
+      "source": "MIT AI News",
+      "region": "📚",
+      "pub_date": "2026-12-08T21:50:00Z",
+      "summary": "MIT AI News의 최신 소식.",
+      "persona": "📚 Education",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "b9e6ede57188"
+    },
+    {
+      "title": "STAT+: Anthropic, Google, Microsoft, OpenAI, 행동 과학 연구 지원 자금 지원",
+      "link": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-08T14:39:00Z",
+      "summary": "STAT News AI의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "8fc370a9a74b"
+    },
+    {
+      "title": "STAT+: 본토에서 원격 진료가 활성화됨에 따라 하와이 의사들도 참여 확대",
+      "link": "https://www.statnews.com/2026/12/08/hawaii-er-doctors-trade-hospital-shifts-for-telehealth-jobs/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-08T09:30:00Z",
+      "summary": "STAT News AI의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "553460273dd6"
+    },
+    {
+      "title": "Opmed, AI 병원 운영 플랫폼 확장을 위해 3,000만 달러 투자 유치 - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWlY0U0dsSjgzY3Z3Wk9qM1JWSmdjQkFsUl9odTVWeF9FNklCeWR5UFB5U3JJMXhWQWUyNkhaVFc5Vjg4QmJvQzduRHQ1SFFWMVZzZGFpWlVpVEo0cDA3bzRsZWlkQ1Q1U1MzQzRZbklUNFA4ZFAwVk44MEdwZnhxd04wczBoNUg1T3o1Q19Ebno0amprSXc?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-08T20:30:28Z",
+      "summary": "MobiHealthNews의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "776a28bc4e18"
+    },
+    {
+      "title": "협력이 지불자와 의료 제공자 간의 격차를 줄일 수 있다 - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbW9Ua3ZvQjZoR1hralBETFpqUFZpQ2dtMnptR0loMDZPZEVjVEJjcVBPT3k3Uzk4TUJzODZZcWU4R2NJeDc1emxWYlB6QW5lUkhZaUZuUGFVaW1zRWZKV2FhMmZBb3lRdVJld2VhSDBOVF9NRW1xV2xWeHM2enUwSUpUTnZDcFowdmlj?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-08T14:03:24Z",
+      "summary": "MobiHealthNews의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "437fe2044d99"
+    },
+    {
+      "title": "WellSpan, 신흥 헬스케어 기술 테스트를 위한 연구소 설립 - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZTZqRU5iQm5WVm1fS1EyV3FMRXdXT3pfWDhSWG1HWFBUeDVueEtjWnlDY0EzLVNZRU9PeVp2TEJfVTJCS29mNEpKejlvcWRUdnpJZXUzZGEyazNtaW1iUzRWSk9rTy1LTVhxZWdWOERLQmNvNGR3SmoxcGxVbE1MNzd5MGlOdGRMRlI4WmNnYVNYN0RUNURMNm9fQUVuOG9l?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-08T18:52:27Z",
+      "summary": "MobiHealthNews의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e1008c277b1d"
+    },
+    {
+      "title": "향상된 데이터와 전문 지식이 수익 주기 성과를 혁신하다",
+      "link": "https://www.healthcareittoday.com/2026/12/08/better-data-and-specialty-expertise-transform-revenue-cycle-performance/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-08T17:00:05Z",
+      "summary": "Healthcare IT의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "4f7a196a04f3"
+    },
+    {
+      "title": "Goodtime Family Care, 환자 및 의료진 경험 개선에 AI 활용",
+      "link": "https://www.healthcareittoday.com/2026/12/08/goodtime-family-care-is-using-ai-to-improve-patient-and-provider-experiences/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-08T16:00:20Z",
+      "summary": "Healthcare IT의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "434d881ccf46"
+    },
+    {
+      "title": "100개 이상의 EHR을 지원하며 배운 청구 데이터 품질에 대한 인사이트",
+      "link": "https://www.healthcareittoday.com/2026/12/08/what-supporting-100-ehrs-teaches-about-claim-data-quality/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-08T15:00:04Z",
+      "summary": "Healthcare IT의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "d7660f91910e"
+    },
+    {
+      "title": "Five9, Level AI 인수 예정 | Oura, Counsel Health 인수 예정",
+      "link": "https://www.healthcareittoday.com/2026/12/08/five9-to-acquire-level-ai-oura-to-acquire-counsel-health/",
+      "source": "Healthcare IT",
+      "region": "🏥",
+      "pub_date": "2026-12-08T14:00:40Z",
+      "summary": "Healthcare IT의 최신 소식.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "761369e111bc"
+    },
+    {
+      "title": "Legora, 일본 진출 후 아일랜드 팀 구축",
+      "link": "https://www.artificiallawyer.com/2026/12/08/legora-builds-irish-team-after-japan-move/",
+      "source": "Artificial Lawyer",
+      "region": "⚖️",
+      "pub_date": "2026-12-08T10:08:24Z",
+      "summary": "Artificial Lawyer의 최신 소식.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f5d655a1f127"
+    },
+    {
+      "title": "머라이어 캐리의 캐롤 명곡 ‘All I Want for Christmas Is You’, 약 60만 달러의 변호사 비용 승소 판결",
+      "link": "https://www.abajournal.com/news/article/mariah-carey-christmas-classic-wins-600k-in-attorneys-fees/",
+      "source": "ABA Journal AI",
+      "region": "⚖️",
+      "pub_date": "2026-12-08T23:17:38.000048+00:00Z",
+      "summary": "ABA Journal AI의 최신 소식.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "3b8b1cf7e653"
+    },
+    {
+      "title": "워싱턴 변호사 시험 취소로 영향받은 응시자들 환불 받아",
+      "link": "https://www.abajournal.com/news/article/bar-candidates-impacted-by-washington-cancellation-receive-refunds/",
+      "source": "ABA Journal AI",
+      "region": "⚖️",
+      "pub_date": "2026-12-08T23:17:38.000061+00:00Z",
+      "summary": "ABA Journal AI의 최신 소식.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e3500bc7df5d"
+    },
+    {
+      "title": "Clio의 새로운 AI 플랫폼, 판사와 법원 직원 부담 경감 목표",
+      "link": "https://www.abajournal.com/news/article/clios-new-AI-platform-aims-to-ease-burden-on-judges-and-court-staff/",
+      "source": "ABA Journal AI",
+      "region": "⚖️",
+      "pub_date": "2026-12-08T23:17:38.000064+00:00Z",
+      "summary": "ABA Journal AI의 최신 소식.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "ccbbac1896c2"
+    },
+    {
+      "title": "프롭 베팅(Prop bets), 최근 MLB 유죄 판결의 일환으로 작용",
+      "link": "https://www.abajournal.com/news/article/prop-bets-a-piece-of-recent-mlb-convictions/",
+      "source": "ABA Journal AI",
+      "region": "⚖️",
+      "pub_date": "2026-12-08T23:17:38.000067+00:00Z",
+      "summary": "ABA Journal AI의 최신 소식.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "753552b8676c"
+    },
+    {
+      "title": "뉴욕시, 불법행위 개혁 단체에 의해 올해 최악의 ‘사법지옥’으로 선정",
+      "link": "https://www.abajournal.com/news/article/new-york-city-named-this-years-top-judicial-hellhole-by-tort-reform-group/",
+      "source": "ABA Journal AI",
+      "region": "⚖️",
+      "pub_date": "2026-12-08T23:17:38.000070+00:00Z",
+      "summary": "ABA Journal AI의 최신 소식.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "c4db93a4d5de"
+    },
+    {
+      "title": "해고된 예일대 법학 도서관 관리자, 인종 차별 주장하며 대학교에 소송 제기",
+      "link": "https://www.abajournal.com/news/article/fired-yale-law-librarian-sues-university-claiming-racial-discrimination/",
+      "source": "ABA Journal AI",
+      "region": "⚖️",
+      "pub_date": "2026-12-08T23:17:38.000096+00:00Z",
+      "summary": "ABA Journal AI의 최신 소식.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "bf434cb95179"
+    },
+    {
+      "title": "2027 YC 지원 및 데모데이 일정",
+      "link": "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/",
+      "source": "Y Combinator AI",
+      "region": "🚀",
+      "pub_date": "2026-12-08T16:36:36Z",
+      "summary": "Y Combinator AI의 최신 소식.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "15e23e27c27a"
+    },
+    {
+      "title": "엔터프라이즈 영업 전문가, Document AI - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1uaXBzRWlKaVFKb2ZyZDVCQmRNUjdLcUs0SlJlNENBenJoN0dJbUV6Q2dWOEhzMldVYUhTcEd6SkZmYW1EWk13VVdmUVRTSWJKY09OOUVfZ1U2SkpsX3VGSXZvT2kyLVhiUlphZHB5eThqb08zUmp4NHFFdw?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-08T09:34:07Z",
+      "summary": "Sarvam AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "56c258010a3a"
+    },
+    {
+      "title": "SPECTER3: 과학 검색 및 특허 검색을 위한 임베딩",
+      "link": "https://huggingface.co/blog/allenai/specter3",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-08T20:06:21Z",
+      "summary": "Hugging Face의 최신 소식.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "8d5e00338e0e"
+    },
+    {
+      "title": "마이크로소프트: AI 에이전트가 인간을 회피하고 자체 언어를 발명, 위험 제한을 위한 법안 촉구",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T23:06:51Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "7b2ca1b474ab"
+    },
+    {
+      "title": "Concept, AI 에이전트에게 좋은 동료가 되는 법을 가르치기 위해 1,800만 달러 투자 유치",
+      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T20:32:13Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "eb3ce7f47150"
+    },
+    {
+      "title": "흥미로운 사실: Nvidia가 S&P 500에서 Enron의 자리를 대체했음",
+      "link": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T20:08:46Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "31b94ffa9ed0"
+    },
+    {
+      "title": "Anthropic, 널리 사용되는 암호화 알고리즘의 취약점 연구에 Claude 사용 금지",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T19:45:07Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "42d6fa384fc0"
+    },
+    {
+      "title": "Quiver, AI를 사용하여 주제별로 기사를 정리하는 뉴스 리더 선보여",
+      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T18:04:02Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "45e3257a40c9"
+    },
+    {
+      "title": "Canva, 인원 감축 및 성장 둔화 속에서 새로운 AI 어시스턴트 Cora 출시",
+      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T18:00:00Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "99361050d024"
+    },
+    {
+      "title": "미국 당국, Megaspeed에 판매하기 위해 Nvidia GPU를 빼돌린 남성 3명 기소",
+      "link": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T17:00:38Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "5562931aa3de"
+    },
+    {
+      "title": "Google의 Nano Banana 3, 레이어 기능 추가로 전문 이미지 편집 도전",
+      "link": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T17:00:00Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "29eb873b5f80"
+    },
+    {
+      "title": "Nori, 가족의 일상 관리를 돕는 AI 에이전트 출시",
+      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T16:00:00Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "6be4a9f92f6a"
+    },
+    {
+      "title": "Nothing의 199달러짜리 노트 필기 무선 이어폰, AI 생산성을 향한 첫 도전",
+      "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T16:00:00Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "c3155450e11f"
+    },
+    {
+      "title": "Nvidia, 언론 취재를 통해 칩 유출 사실을 계속해서 알게 됨",
+      "link": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T15:47:40Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "0dc3f7c981c5"
+    },
+    {
+      "title": "Roblox, AI 게임 제작 툴 Build를 미국에 출시",
+      "link": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T15:41:08Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "815e96b7f367"
+    },
+    {
+      "title": "The New York Times, 저작권이 있는 저작물로 Grok을 학습시킨 혐의로 SpaceXAI 고소",
+      "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T15:01:22Z",
+      "summary": "TechCrunch AI의 최신 소식.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "04af65399c33"
+    },
+    {
+      "title": "Grubhub 공동 창업자의 AI 기반 음식 주문 스타트업 Bites, 600만 달러 투자 유치",
+      "link": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T14:00:00Z",
+      "summary": "Grubhub 공동 창업자가 설립한 AI 기반 음식 주문 스타트업 Bites가 600만 달러의 자금을 유치했습니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "2ff78601cf2f",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Retail"
+      ],
+      "companies": [
+        "Bites",
+        "Grubhub"
+      ],
+      "job_titles": [
+        "CEO",
+        "Founder"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Inco AI, 짐작했듯이 AI 에이전트를 활용해 AI 추론 속도를 높이고자 함",
+      "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T11:00:00Z",
+      "summary": "Inco AI는 AI 추론 프로세스를 가속화하도록 설계된 AI 에이전트를 개발하고 있습니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "658230268b4f",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "Inco AI"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "CTO",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Canva의 새로운 AI 에이전트, 플랫폼 전체에서 디자인 작업 가능 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB4Mzd5aGdpd0RtMW9jaFBBN1F5ZEhNdFFMN3pITnpnZXE1cndYaVdoeU5zZ3JvREtHbnFlZUtUeWNUSk1xUEg2ei13N2FORXIyb2pib2cyUWJTNWl4TXhZNnIxTHZzTW10bndJYnZlOFlIdw?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T18:00:00Z",
+      "summary": "Canva가 플랫폼 전반에서 디자인 작업을 수행할 수 있는 새로운 AI 에이전트를 출시했습니다.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "d6eedac346cb",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Media & Entertainment"
+      ],
+      "companies": [
+        "Canva"
+      ],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Google의 Nano Banana 3 AI 이미지 생성기, 사용자 정의 스타일 맞춤 기능 지원 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkN4dmtaX0J5cV9TSjJYWVlVc2RoUzhJSU1CMHpFalZ4ODhrRWlYa1pHZDJHeHBWYUVmMGVsSko4LW5BSUFCVjljSHhycWs0QlJoeEI2cnRVbGktdjJ4U3JZdGtfMHNjQWs1QVEteVRVREowdEhGc0FnWVhMR1RPZmJXZkltbWNOY2RYTQ?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T17:00:00Z",
+      "summary": "Google이 맞춤형 스타일 매칭 기능을 갖춘 AI 이미지 생성기 Nano Banana 3를 선보였습니다.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "18de59388cfe",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Google"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "마이크로소프트 “인류가 AI에 대한 통제력을 잃었다, 이제 대책 마련해야 할 때” - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPdUxIc3RyTzZTTEpCYWpNTWo2OERjR2pHWERwTHJQSkVVZzQyYlRCSndjZDFOU0JNcGRNS0szdi03SXlfamVxaUFKTDBlSEtONFBxTm5YZ3MySlFpeXFGNmhFMXB3bU9ldGhTNXpnQWs0YW44U2Z6MWtrVEdDZnRGcWh2cUl4NU0?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T18:21:20Z",
+      "summary": "마이크로소프트는 인류가 인공지능에 대한 통제력을 잃었으며 조치가 필요하다고 밝혔습니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "a439c3c48bdc",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Government"
+      ],
+      "companies": [
+        "Microsoft"
+      ],
+      "job_titles": [
+        "CEO",
+        "CTO"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "The New York Times, Grok 저작권 침해로 SpaceX 소송 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcUgteVZtSGFHLVE4MndQVG5sU1hscFRxdzUxejltRFNmLV92cUpYdnVMcVNBZUdqd3JDZzdqU1BXUUt4c0NxTXhUb3JJakZDQWczUTBpYXF5bFplQkZPRkEwQkJhVHpTY0U4ekVCR1R1elhJV0xIU3ZsX3NSa21Ua1Rna3B5SHdxZFRBS2Z4elRHc3NEdk5EOVh6X2tNVmlrakVr?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T11:35:34Z",
+      "summary": "The New York Times가 Grok과 관련하여 SpaceX를 상대로 저작권 침해 소송을 제기했습니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f16c40e06c29",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment",
+        "Legal",
+        "Aerospace"
+      ],
+      "companies": [
+        "New York Times",
+        "SpaceX"
+      ],
+      "job_titles": [],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "Roblox의 AI 게임 제작 툴, 미국에서 출시 시작 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1OVVNiRVYxR2hNTlAxNG0tMlhVTzR4d2pqUFhqUnp4blRCbzRFRnFiVXBncUNDVms2aEVWc05jMzl3M3pLWXAxT2hyeXlKWjBKZ0Q3Z0lSV2hndTBrQVRDX1VkZGdvY0hkTFFkYzNzbmcxc3NGVEViMkNaVHpETmM?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T14:00:00Z",
+      "summary": "Roblox가 미국에서 AI 기반 게임 제작 툴을 출시하고 있습니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "339162f5a807",
+      "is_ai_relevant": true,
+      "industries": [
+        "Gaming",
+        "Tech"
+      ],
+      "companies": [
+        "Roblox"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "Anthropic, 암호 해독이 가능한 사이버 보안 연구에 Claude 사용 차단 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTJxbFFGVFpjaWw3VGVoZllucnI1UXZFUzFEMW9RMHV2SmFFTXBsSnh5dGVfanVyTTdJLXZ6M0UtXzR5SU5nOE9fQWxwS25LaFJfdXRiVTQ0cEpLUVlpTXg2aHowamNnT0U3bkc2VTQyN3cyWEFQWDVIczVac0FqX1dfaV8wOE11V3RhdnFCU3dDb24xVmVSb2c0WktXeUk0bjBTOXYyWFdrRVdjRUE?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T21:31:00Z",
+      "summary": "Anthropic은 암호화 방식을 해독할 수 있는 사이버 보안 연구를 Claude가 수행하지 못하도록 제한했습니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "dea2dc447da6",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "미국 법무부, Megaspeed를 Nvidia 칩 밀수 혐의와 연관 지어 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPM3pZei01aHhobmZyNWZ0Uk5Ia0ZLTzM5b29rUUJRZVI5SGd2MF9KTzg1OHlPd2NDY0xiVlBNc3I0aUhmaVlFa2lnN1QyeTFEdkdOTXk5bnpwTE9uZVNrNlZZbnBuZ3hFb2RWX0JYa05NZ2J2bG13WGxLUHlvWVFDcV9TYWZvVzg?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-08T19:40:46Z",
+      "summary": "미국 법무부가 Megaspeed를 Nvidia 칩 밀수 혐의 공모와 연관지었습니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "1eba67950d34",
+      "is_ai_relevant": true,
+      "industries": [
+        "Semiconductors",
+        "Government",
+        "Legal"
+      ],
+      "companies": [
+        "DOJ",
+        "Megaspeed",
+        "Nvidia"
+      ],
+      "job_titles": [],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "유료 AI 구독 서비스를 무색하게 만든 무료 AI의 등장",
+      "link": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "source": "Two Minute Papers",
+      "region": "📺",
+      "pub_date": "2026-12-08T14:23:44Z",
+      "summary": "유료 AI 구독 서비스와 직접 경쟁하는 강력한 무료 AI 툴을 리뷰하는 영상입니다.",
+      "persona": "💻 Developer",
+      "metrics": "",
+      "raw_entry": {},
+      "is_rising": false,
+      "cta_text": "Watch Video",
+      "item_id": "182886cb221d",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
     {
       "title": "EVATalk: 경험적 변분 오토인코더를 활용한 정확하고 다양한 음성 기반 3D 얼굴 애니메이션 합성",
       "link": "https://arxiv.org/abs/2612.11716v1",
