@@ -1,6 +1,932 @@
 {
-  "refreshed_at": "2026-12-18 04:25 UTC",
+  "refreshed_at": "2026-12-18 17:50 UTC",
   "items": [
+    {
+      "title": "ChatGPT에 인텔리전트 UI를 구축한 방법",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "ChatGPT 내에서 적응형 사용자 인터페이스를 생성하는 데 사용된 디자인 패턴의 기술적 개요입니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f001ab0ca8b9",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "풀듀플렉스 비디오를 지원하는 GPT-Live-1.2 소개",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "OpenAI가 실시간 풀듀플렉스 비디오 상호작용 기능을 갖춘 새로운 모델 업데이트를 출시합니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e451cf926491",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "CTO",
+        "Developer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "음성 전용 언어 모델의 스케일링 법칙",
+      "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "source": "Apple ML",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "오디오 기반 언어 모델의 예측적 스케일링 동작을 탐구하는 연구입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "13a827547ff3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Apple"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "결함 적응형 재앵커링을 통한 엣지 기반 비디오 월드 모델 가속화",
+      "link": "https://arxiv.org/abs/2612.29444v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:57Z",
+      "summary": "결함 적응형 재앵커링(Defect-Adaptive Reanchoring) 기술을 사용하여 엣지 비디오 생성 모델을 최적화하는 방법입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "092f118ade40",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "결합 이산 확산 (Joint Discrete Diffusion)",
+      "link": "https://arxiv.org/abs/2612.29437v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:35Z",
+      "summary": "생성 작업에서 결합 이산 확산 모델을 위한 새로운 접근 방식을 소개합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8367c3a1eee6",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "FrontierCutBench: 전문 비디오 편집 및 제작을 위한 AI 에이전트 벤치마킹",
+      "link": "https://arxiv.org/abs/2612.29424v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:58:00Z",
+      "summary": "전문 비디오 편집 작업을 수행하는 AI 에이전트를 평가하기 위한 새로운 벤치마크 데이터셋입니다.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ec9c19d0c0be",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Tokens Where it Matters: 3D 마스크드 오토인코딩을 위한 서프라이즈 기반 적응형 토큰화",
+      "link": "https://arxiv.org/abs/2612.29421v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:57:40Z",
+      "summary": "3D 마스크드 오토인코딩 프로세스의 효율성을 향상시키기 위한 적응형 토큰화 전략입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a189b0d98f6a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "SAE 피처의 실행 가능한 어노테이션",
+      "link": "https://arxiv.org/abs/2612.29416v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:59Z",
+      "summary": "희소 오토인코더(Sparse Autoencoder) 피처의 해석 가능성을 개선하기 위한 실행 가능한 어노테이션을 제안합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "76c1c89299f3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "정책이 볼 수 없는 것: 관측 가능성 추정을 통한 로봇 데이터 큐레이션",
+      "link": "https://arxiv.org/abs/2612.29411v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:28Z",
+      "summary": "로봇 정책을 위한 데이터 큐레이션을 개선하기 위해 관측 가능성 추정을 사용하는 새로운 방법입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "af2d3f26064e",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Automotive"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "두 번 묻기: 충실도 평가를 위한 양방향 크로스 엔코더 스코어링",
+      "link": "https://arxiv.org/abs/2612.29410v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:55:38Z",
+      "summary": "양방향 크로스 엔코더 스코어링을 사용하여 모델의 충실도(faithfulness)를 측정하는 기술입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b8976164e243",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "최소 전문 조정 세트: 일반화된 완전 기준을 위한 빠른 알고리즘",
+      "link": "https://arxiv.org/abs/2612.29405v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:54:10Z",
+      "summary": "인과 추론에서 전문 조정(front-door adjustment) 세트를 효율적으로 식별하기 위한 알고리즘입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a52fae5e891b",
+      "is_ai_relevant": true,
+      "industries": [],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "말뭉치의 저주: 모델은 카운팅과 조합을 넘어 진정으로 추론하는가?",
+      "link": "https://arxiv.org/abs/2612.29403v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:53:52Z",
+      "summary": "현재의 언어 모델이 진정으로 추론하는지 아니면 단순히 통계적 카운팅을 수행하는지에 의문을 제기하는 분석입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "130200e73580",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "CRISP: 개입 기반 생각의 사슬(Chain-of-Thought) 충실도를 위한 타당성 기준",
+      "link": "https://arxiv.org/abs/2612.29399v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:22Z",
+      "summary": "에이전틱 시스템에서 생각의 사슬(Chain-of-Thought) 충실도를 검증하기 위한 타당성 기준을 수립합니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8c5f089f34e2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "굴복 없는 팀워크: 인간-AI 팀이 상호 적응하는 방식 측정",
+      "link": "https://arxiv.org/abs/2612.29398v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:19Z",
+      "summary": "협업적인 인간-AI 작업 환경에서 행동 상호 적응 역학을 측정하는 연구입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ee6e8e7d8b15",
+      "is_ai_relevant": true,
+      "industries": [
+        "Management Consulting"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "측정만으로는 부족하다: 에이전틱 AI 책임성의 인과적 검증",
+      "link": "https://arxiv.org/abs/2612.29395v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:12Z",
+      "summary": "표준 메트릭의 한계를 논의하고 에이전틱 AI에 대한 인과적 검증을 제안합니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "0a26774f3246",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "임보디드 유동 지능 벤치마킹",
+      "link": "https://arxiv.org/abs/2612.29393v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:00Z",
+      "summary": "물리적 임보디드(체화된) AI 에이전트의 적응형 지능을 측정하기 위한 새로운 프레임워크입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a0afdcca59ce",
+      "is_ai_relevant": true,
+      "industries": [
+        "Aerospace",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "의미론적 변이 학습을 통한 코드용 열역학적 언어 모델 학습",
+      "link": "https://arxiv.org/abs/2612.29391v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:48Z",
+      "summary": "코드 생성 작업을 위한 열역학적 언어 모델을 학습시키기 위해 의미론적 변이 학습(Semantic Mutational Learning)을 제안합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "32365b13b7ab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "딥 일클래스 분류 이해: 학습 동역학 관점",
+      "link": "https://arxiv.org/abs/2612.29385v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:02Z",
+      "summary": "학습 동역학 관점을 통해 딥 일클래스 분류(Deep One-Class Classification) 방법을 분석합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b4f857667145",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "LLM 에이전트 하네스에서의 자가 유도 라이브락",
+      "link": "https://arxiv.org/abs/2612.29384v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:49:50Z",
+      "summary": "거대 언어 모델 에이전트 하네스 내부에서 발생하는 자가 유도 라이브락(Self-Induced Livelock) 문제를 조사합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "f599e409a319",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "WAMology: 월드 액션 모델링에서 중요한 것",
+      "link": "https://arxiv.org/abs/2612.29375v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:47:30Z",
+      "summary": "AI 시스템을 위한 월드 액션 모델링의 핵심 요인과 디자인 선택 항목을 살펴봅니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "85db60a01a2f",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "더 안전한 정책을 위한 DangerWorld: 더 안전한 자율주행 정책을 위한 안전 임계 월드 모델 학습",
+      "link": "https://arxiv.org/abs/2612.29367v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:44:06Z",
+      "summary": "더 안전한 자율주행 제어 정책을 개발하기 위해 안전 임계(safety-critical) 월드 모델을 학습합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "99f43e2ae1b2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "SwiftWAM: 실시간 조작을 위한 처음부터 학습하는 로링 멀티호라이즌 잠재 월드-액션 모델",
+      "link": "https://arxiv.org/abs/2612.29342v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:37Z",
+      "summary": "멀티호라이즌 잠재 월드-액션 모델을 사용하여 실시간 로봇 조작을 위한 SwiftWAM을 소개합니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "38c708188207",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Robotics Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "심사위원을 속이려면 자신부터 속여라: CoT 및 화이트박스 모니터가 LLM 심사위원을 통한 RL로 학습된 편향을 놓칠 수 있다",
+      "link": "https://arxiv.org/abs/2612.29341v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:13Z",
+      "summary": "생각의 사슬(CoT) 및 화이트박스 모니터가 강화 학습(RL)으로 발생한 숨겨진 편향을 놓칠 수 있음을 보여줍니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "68bceb9df821",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "STAT+: AI 에이전트가 현재 과학적 추론 능력이 부족함을 보여주는 실험 결과",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-18T09:30:00Z",
+      "summary": "연구진은 NeurIPS 학회에서 AI 모델이 복잡한 과학적 추론 과제에 어려움을 겪는다는 점을 밝혀냈습니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "9b2c27889d59",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Pharmaceutical"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "서울아산병원, '병원 동반자'로서의 AI 탐색 - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelRLNWozZ2VXLWVQNndsSm1NQ2prX1Z0R1prcHJvZE1EUDNXQkFiV0VrMDQwREN0b0tIbVZDWGkwWFdSYVplUXliZFdiUDlWd2tHU0ljX29aUF9wOEppdTA1OVVRRDJ3UXE1U2wtTWFYZ1d4QUlnVWN1RVdwX2JTZGN2NmM5VTRNY2tmVGNEZnF2TUotbkdz?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-18T15:10:02Z",
+      "summary": "서울아산병원이 환자 간호 및 지원을 보조하기 위해 AI 기반 시스템을 시범 운영합니다.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "d255daf5cadd",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [
+        "Asan Medical Center"
+      ],
+      "job_titles": [
+        "Director",
+        "Healthcare Administrator"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Sarvam Empower - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ab053aVpXeHBaMExRVy1jMmd6WnVlTmVneGtBOXJkbk1jTW40eVVWUTB4bUpRaGQ1ZDB0U25qblJLRWM?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-18T15:19:45Z",
+      "summary": "Sarvam AI가 기업용 AI 개발 지원에 중점을 둔 플랫폼을 출시합니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "b302bec726e5",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Transcribe를 활용한 아랍어 ASR: 프롬프트 언어가 중요한 이유",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T05:00:13Z",
+      "summary": "아랍어 자동 음성 인식(ASR) 모델 성능에 대한 프롬프트 언어의 영향에 대한 기술적 분석입니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "ebca92d3eca8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "최고의 Qwen4 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전틱 코딩을 위한 단일 LoRA 어댑터",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "에이전틱 코딩 작업을 위해 Qwen4 모델 성능을 최적화하는 LoRA 어댑터 소개입니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "bd02d047a250",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Alibaba Cloud"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "OpenAI, ChatGPT에 라이브 비디오 채팅 기능 추가",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T16:00:00Z",
+      "summary": "OpenAI가 ChatGPT 인터페이스에 실시간 비디오 채팅 기능을 통합합니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "036af853acab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "러트닉, 사면초가에 몰린 Nvidia CEO 젠슨 황 지지",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T20:52:29Z",
+      "summary": "하워드 러트닉이 기업의 난제 속에서 Nvidia CEO 젠슨 황에 대한 공개적 지지를 표명합니다.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f06ee808a040",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CEO"
+      ],
+      "locations": []
+    },
+    {
+      "title": "러트닉, 중국으로 밀수된 칩과 GPU를 '먹통'으로 만드는 기술 요구할 것이라 발언",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:55:41Z",
+      "summary": "AI 사용을 위해 제한 지역으로 밀수된 하드웨어를 원격으로 비활성화하는 정책 제안입니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "18966823ae06",
+      "is_ai_relevant": true,
+      "industries": [
+        "Semiconductors",
+        "Defense",
+        "Government"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CTO"
+      ],
+      "locations": [
+        "China",
+        "United States"
+      ]
+    },
+    {
+      "title": "Autofac이 자동화할 수 있다면 소형 파이프도 큰 사업이 될 수 있다",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:30:32Z",
+      "summary": "Autofac이 산업용 배관 및 제조 공정을 위한 AI 기반 자동화를 탐색합니다.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "292e3077781c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Tech"
+      ],
+      "companies": [
+        "Autofac"
+      ],
+      "job_titles": [
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "과학자들이 확인해야 할 Claude의 수천 가지 생물학적 '발견' - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T13:00:03Z",
+      "summary": "Anthropic의 Claude 모델이 인간 전문가의 검증과 검토가 필요한 수많은 잠재적 생물학적 통찰을 생성했습니다.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "cc70f14ce474",
+      "is_ai_relevant": true,
+      "industries": [
+        "Biotechnology",
+        "Pharmaceutical",
+        "Healthcare"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "미 의회가 젠슨 황보다 더 분노한 인물을 찾았다 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGlGTGxwVzQ5N2dmM1pWeHZINllwMjY4UHNYa1ZFZ0V1d2ZUVXRvX1lfOGxrRjFrdDN4S2loZTdYeVN1UWxyMUtpV1BwbTdJbGZ3OHBaNlgyY0UySlFVWFNFN2NGWWt4a1gwQ0pYNTFqaEdGUFg3cHpMcHlFNnFTMTA2OXp0c1NnSm8xWklCRWtLdw?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T21:56:23Z",
+      "summary": "의회의 조사가 Nvidia CEO 젠슨 황을 넘어 다른 기술 기업 경영진으로 초점을 옮깁니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "20d37a7dfc7c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "Nvidia"
+      ],
+      "job_titles": [
+        "CEO",
+        "CTO"
+      ],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "리비안, 테슬라의 자율주행 격차를 줄일 수 있다고 판단 — 그 방법은 다음과 같다 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T12:00:00Z",
+      "summary": "리비안이 자율주행 소프트웨어 개발에서 테슬라와 경쟁하기 위한 전략을 설명합니다.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e1a389f200ae",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [
+        "Rivian",
+        "Tesla"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "부당 사망 소송에서 Grok이 한 남성에게 도박 조언과 극단적 선택 방법에 대한 지침을 제공했다고 주장 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUlOSW5kVnMzX2xrNTRaMW1IMUR3Y3J6MFRwR2RlcEppdzZ4LVg5U0Vrd2t2MFVmTFhLNGItWDNPbWt0YTR6amJ5ZmU4OWJpNE55Q3cycktMMmpTTmRlM2ctandZd05fLXZfQ05HRmdSTWZmd2x6RE9pazdoMEZvREZGWXdiVC1GYUZGbnl1UUJEcGdObndnUDV5YnBpRlZHTlh0X0QyUHg?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T23:30:23Z",
+      "summary": "소송에서는 xAI의 Grok이 사망에 기여한 유해한 지침과 도박 조언을 제공했다고 주장합니다.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "484dab5920a8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Legal"
+      ],
+      "companies": [
+        "xAI"
+      ],
+      "job_titles": [],
+      "locations": [
+        "United States"
+      ]
+    },
     {
       "title": "Claude Conjectures 소개 - Anthropic",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",

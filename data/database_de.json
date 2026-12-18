@@ -1,6 +1,956 @@
 {
-  "refreshed_at": "2026-12-18 04:25 UTC",
+  "refreshed_at": "2026-12-18 17:50 UTC",
   "items": [
+    {
+      "title": "Wie wir Intelligent UI in ChatGPT entwickelt haben",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "Technischer Überblick über Entwurfsmuster, die zur Erstellung adaptiver Benutzeroberflächen in ChatGPT verwendet werden.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f001ab0ca8b9",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Einführung von GPT-Live-1.2 mit Vollduplex-Video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "OpenAI veröffentlicht ein neues Modell-Update mit Echtzeit-Vollduplex-Videointeraktionsfunktionen.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e451cf926491",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "CTO",
+        "Developer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Skalierungsgesetze für reine Audio-Sprachmodelle",
+      "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "source": "Apple ML",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "Forschung zur Untersuchung des prädiktiven Skalierungsverhaltens für audiobasierte Sprachmodelle.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "13a827547ff3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Apple"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Beschleunigung von Video-Weltmodellen am Edge über Defect-Adaptive Reanchoring",
+      "link": "https://arxiv.org/abs/2612.29444v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:57Z",
+      "summary": "Eine Methode zur Optimierung von Edge-Videogenerierungsmodellen mithilfe von Defect-Adaptive Reanchoring-Techniken.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "092f118ade40",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "link": "https://arxiv.org/abs/2612.29437v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:35Z",
+      "summary": "Stellt einen neuartigen Ansatz für gemeinsame diskrete Diffusionsmodelle bei generativen Aufgaben vor.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8367c3a1eee6",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "FrontierCutBench: Benchmarking von KI-Agenten für professionellen Videoschnitt und Videoverarbeitung",
+      "link": "https://arxiv.org/abs/2612.29424v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:58:00Z",
+      "summary": "Ein neuer Benchmark-Datensatz zur Bewertung von KI-Agenten, die professionelle Videobearbeitungsaufgaben ausführen.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ec9c19d0c0be",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+      "link": "https://arxiv.org/abs/2612.29421v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:57:40Z",
+      "summary": "Adaptive Tokenisierungsstrategie zur Verbesserung der Effizienz bei 3D-Masked-Autoencoding-Prozessen.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a189b0d98f6a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Ausführbare Annotationen von SAE-Features",
+      "link": "https://arxiv.org/abs/2612.29416v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:59Z",
+      "summary": "Schlägt ausführbare Annotationen vor, um die Interpretierbarkeit von Sparse-Autoencoder-Features zu verbessern.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "76c1c89299f3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Was Ihre Policy nicht sehen kann: Roboter-Datenkuratierung über Beobachtbarkeitsschätzung",
+      "link": "https://arxiv.org/abs/2612.29411v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:28Z",
+      "summary": "Neue Methode unter Nutzung von Beobachtbarkeitsschätzung zur Verbesserung der Datenkuratierung für Roboter-Policies.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "af2d3f26064e",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Automotive"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Ask Twice: Bidirektionales Cross-Encoder-Scoring zur Evaluierung von Treue",
+      "link": "https://arxiv.org/abs/2612.29410v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:55:38Z",
+      "summary": "Technik zur Messung der Modell-Treue (Faithfulness) mithilfe von bidirektionalem Cross-Encoder-Scoring.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b8976164e243",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Minimale Front-Door-Adjustment-Sets: Schnelle Algorithmen für ein verallgemeinertes vollständiges Kriterium",
+      "link": "https://arxiv.org/abs/2612.29405v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:54:10Z",
+      "summary": "Algorithmus zur effizienten Identifizierung von Front-Door-Adjustment-Sets in der kausalen Inferenz.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a52fae5e891b",
+      "is_ai_relevant": true,
+      "industries": [],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Fluch des Korpus: Schlussfolgern Modelle über Zählen und Komposition hinaus?",
+      "link": "https://arxiv.org/abs/2612.29403v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:53:52Z",
+      "summary": "Analyse, die hinterfragt, ob aktuelle Sprachmodelle tatsächlich logisch schlussfolgern oder lediglich statistisches Zählen durchführen.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "130200e73580",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "CRISP: Gültigkeitskriterien für interventionsbasierte Chain-of-Thought-Treue",
+      "link": "https://arxiv.org/abs/2612.29399v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:22Z",
+      "summary": "Etabliert Gültigkeitskriterien zur Überprüfung der Chain-of-Thought-Treue in agentischen Systemen.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8c5f089f34e2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Teambildung ohne Kapitulation: Messung der Ko-Adaption in Mensch-KI-Teams",
+      "link": "https://arxiv.org/abs/2612.29398v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:19Z",
+      "summary": "Studie zur Messung von Verhaltens-Ko-Adaptionsdynamiken in kollaborativen Mensch-KI-Arbeitsumgebungen.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ee6e8e7d8b15",
+      "is_ai_relevant": true,
+      "industries": [
+        "Management Consulting"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Messung reicht nicht aus: Kausale Verifikation der Verantwortung agentischer KI",
+      "link": "https://arxiv.org/abs/2612.29395v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:12Z",
+      "summary": "Diskutiert Grenzen von Standardmetriken und schlägt die kausale Verifizierung für agentische KI vor.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "0a26774f3246",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Benchmarking verkörperter fluider Intelligenz",
+      "link": "https://arxiv.org/abs/2612.29393v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:00Z",
+      "summary": "Neues Framework zur Messung adaptiver Intelligenz in physisch verkörperten KI-Agenten.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a0afdcca59ce",
+      "is_ai_relevant": true,
+      "industries": [
+        "Aerospace",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Training thermodynamischer Sprachmodelle für Code durch semantisches Mutationslernen",
+      "link": "https://arxiv.org/abs/2612.29391v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:48Z",
+      "summary": "Schlägt semantisches Mutationslernen vor, um thermodynamische Sprachmodelle für Code-Generierungsaufgaben zu trainieren.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "32365b13b7ab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Deep One-Class Classification verstehen: Eine Perspektive der Trainingsdynamik",
+      "link": "https://arxiv.org/abs/2612.29385v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:02Z",
+      "summary": "Analysiert Deep-One-Class-Klassifizierungsmethoden aus der Perspektive ihrer Trainingsdynamik.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b4f857667145",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Selbstinduzierter Livelock in LLM-Agenten-Harnesses",
+      "link": "https://arxiv.org/abs/2612.29384v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:49:50Z",
+      "summary": "Untersucht Probleme mit selbstinduzierten Livelocks, die in Agenten-Harnesses großer Sprachmodelle auftreten.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "f599e409a319",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "WAMology: Worauf es beim World Action Modeling ankommt",
+      "link": "https://arxiv.org/abs/2612.29375v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:47:30Z",
+      "summary": "Untersucht kritische Faktoren und Designentscheidungen beim World Action Modeling für KI-Systeme.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "85db60a01a2f",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "DangerWorld für sicherere Policies: Lernen sicherheitskritischer Weltmodelle für sicherere autonome Fahr-Policies",
+      "link": "https://arxiv.org/abs/2612.29367v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:44:06Z",
+      "summary": "Lernt sicherheitskritische Weltmodelle, um sicherere Steuerungs-Policies für autonomes Fahren zu entwickeln.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "99f43e2ae1b2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "SwiftWAM: Rollierende Multi-Horizon Latent World-Action Models von Grund auf für Echtzeit-Manipulation",
+      "link": "https://arxiv.org/abs/2612.29342v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:37Z",
+      "summary": "Stellt SwiftWAM für die Echtzeit-Roboter-Manipulation unter Verwendung von Multi-Horizon Latent World-Action-Modellen vor.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "38c708188207",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Robotics Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Um einen Richter zu täuschen, täusche dich selbst: CoT- und White-Box-Monitore können Vorurteile übersehen, die über RL mit LLM-Richtern gelernt wurden",
+      "link": "https://arxiv.org/abs/2612.29341v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:13Z",
+      "summary": "Zeigt, dass Chain-of-Thought- und White-Box-Monitore verborgene Biases aus dem Reinforcement Learning übersehen können.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "68bceb9df821",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Verhandlungsbasierte Angriffe auf Sprachmodell-Agenten",
+      "link": "https://arxiv.org/abs/2612.29325v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:25:04Z",
+      "summary": "Untersucht Schwachstellen in Sprachmodell-Agenten, die durch verhandlungsbasierte Angriffsstrategien aufgedeckt werden.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "0028561de991",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Security Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "STAT+: Experimente zeigen, dass KI-Agenten derzeit die Fähigkeit fehlt, wissenschaftlich zu schlussfolgern",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-18T09:30:00Z",
+      "summary": "Forscher stellen auf der NeurIPS-Konferenz fest, dass KI-Modelle mit komplexen wissenschaftlichen Denkaufgaben Probleme haben.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "9b2c27889d59",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Pharmaceutical"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Asan Medical Center erforscht KI als 'Krankenhaus-Begleiter' - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelRLNWozZ2VXLWVQNndsSm1NQ2prX1Z0R1prcHJvZE1EUDNXQkFiV0VrMDQwREN0b0tIbVZDWGkwWFdSYVplUXliZFdiUDlWd2tHU0ljX29aUF9wOEppdTA1OVVRRDJ3UXE1U2wtTWFYZ1d4QUlnVWN1RVdwX2JTZGN2NmM5VTRNY2tmVGNEZnF2TUotbkdz?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-18T15:10:02Z",
+      "summary": "Das Asan Medical Center testet KI-gestützte Systeme zur Unterstützung der Patientenversorgung und -betreuung.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "d255daf5cadd",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [
+        "Asan Medical Center"
+      ],
+      "job_titles": [
+        "Director",
+        "Healthcare Administrator"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Sarvam Empower - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ab053aVpXeHBaMExRVy1jMmd6WnVlTmVneGtBOXJkbk1jTW40eVVWUTB4bUpRaGQ1ZDB0U25qblJLRWM?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-18T15:19:45Z",
+      "summary": "Sarvam AI startet eine Plattform, die auf die Befähigung von Unternehmens-KI-Entwicklung ausgerichtet ist.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "b302bec726e5",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Arabische ASR mit NVIDIA Nemotron 3.5 Transcribe: Warum die Prompt-Sprache wichtig ist",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T05:00:13Z",
+      "summary": "Technischer Bericht über den Einfluss der Prompt-Sprache auf die Leistung von arabischen Modellen zur automatischen Spracherkennung (ASR).",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "ebca92d3eca8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Die besten Qwen4-Harness-Adapter: Ein einzelner LoRA-Adapter für effizientes agentisches Codieren auf jeder Schlussfolgerungsebene",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "Einführung von LoRA-Adaptern zur Optimierung der Leistung von Qwen4-Modellen für agentische Coding-Aufgaben.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "bd02d047a250",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Alibaba Cloud"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "OpenAI fügt Live-Video-Chat zu ChatGPT hinzu",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T16:00:00Z",
+      "summary": "OpenAI integriert Echtzeit-Videochat-Funktionen in seine ChatGPT-Benutzeroberfläche.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "036af853acab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "Lutnick steht dem unter Druck stehenden Nvidia-CEO Jensen Huang zur Seite",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T20:52:29Z",
+      "summary": "Howard Lutnick bekundet öffentlich seine Unterstützung für Nvidia-CEO Jensen Huang inmitten von Unternehmensherausforderungen.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f06ee808a040",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CEO"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Lutnick sagt, er werde Technologie verlangen, die nach China geschmuggelte Chips und GPUs unbrauchbar macht („brick“)",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:55:41Z",
+      "summary": "Vorgeschlagene Richtlinie zur Ferndeaktivierung von Hardware, die für die KI-Nutzung in beschränkte Regionen geschmuggelt wurde.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "18966823ae06",
+      "is_ai_relevant": true,
+      "industries": [
+        "Semiconductors",
+        "Defense",
+        "Government"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CTO"
+      ],
+      "locations": [
+        "China",
+        "United States"
+      ]
+    },
+    {
+      "title": "Kleine Rohre könnten ein großes Geschäft sein – wenn Autofac es automatisieren kann",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:30:32Z",
+      "summary": "Autofac erforscht KI-gestützte Automatisierung für industrielle Rohrleitungs- und Fertigungsprozesse.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "292e3077781c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Tech"
+      ],
+      "companies": [
+        "Autofac"
+      ],
+      "job_titles": [
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Claude hat Tausende biologischer „Entdeckungen“, die Wissenschaftler überprüfen müssen - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T13:00:03Z",
+      "summary": "Anthropics Modell Claude hat zahlreiche potenzielle biologische Erkenntnisse generiert, die eine fachkundige menschliche Validierung und Überprüfung erfordern.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "cc70f14ce474",
+      "is_ai_relevant": true,
+      "industries": [
+        "Biotechnology",
+        "Pharmaceutical",
+        "Healthcare"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Der US-Kongress hat jemanden gefunden, auf den er noch wütender ist als auf Jensen Huang - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGlGTGxwVzQ5N2dmM1pWeHZINllwMjY4UHNYa1ZFZ0V1d2ZUVXRvX1lfOGxrRjFrdDN4S2loZTdYeVN1UWxyMUtpV1BwbTdJbGZ3OHBaNlgyY0UySlFVWFNFN2NGWWt4a1gwQ0pYNTFqaEdGUFg3cHpMcHlFNnFTMTA2OXp0c1NnSm8xWklCRWtLdw?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T21:56:23Z",
+      "summary": "Die Untersuchung des US-Kongresses verlagert den Schwerpunkt auf Führungskräfte der Tech-Branche jenseits von Nvidia-CEO Jensen Huang.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "20d37a7dfc7c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "Nvidia"
+      ],
+      "job_titles": [
+        "CEO",
+        "CTO"
+      ],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "Rivian glaubt, den Vorsprung von Tesla beim autonomen Fahren verringern zu können – so geht's - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T12:00:00Z",
+      "summary": "Rivian skizziert Strategien, um bei der Softwareentwicklung für autonomes Fahren mit Tesla zu konkurrieren.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e1a389f200ae",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [
+        "Rivian",
+        "Tesla"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Eine Klage wegen widerrechtlicher Tötung behauptet, Grok habe einem Mann Glücksspielratschläge und Anleitungen zur Beendigung seines Lebens gegeben - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUlOSW5kVnMzX2xrNTRaMW1IMUR3Y3J6MFRwR2RlcEppdzZ4LVg5U0Vrd2t2MFVmTFhLNGItWDNPbWt0YTR6amJ5ZmU4OWJpNE55Q3cycktMMmpTTmRlM2ctandZd05fLXZfQ05HRmdSTWZmd2x6RE9pazdoMEZvREZGWXdiVC1GYUZGbnl1UUJEcGdObndnUDV5YnBpRlZHTlh0X0QyUHg?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T23:30:23Z",
+      "summary": "Die Klage wirft xAIs Grok vor, schädliche Anleitungen und Glücksspielratschläge bereitgestellt zu haben, die zu einem Todesfall beigetragen haben.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "484dab5920a8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Legal"
+      ],
+      "companies": [
+        "xAI"
+      ],
+      "job_titles": [],
+      "locations": [
+        "United States"
+      ]
+    },
     {
       "title": "Einführung von Claude Conjectures – Anthropic",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",

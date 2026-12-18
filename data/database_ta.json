@@ -1,6 +1,932 @@
 {
-  "refreshed_at": "2026-12-18 04:25 UTC",
+  "refreshed_at": "2026-12-18 17:50 UTC",
   "items": [
+    {
+      "title": "ChatGPT-யில் Intelligent UI-ஐ நாங்கள் எவ்வாறு உருவாக்கினோம்",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "ChatGPT-க்குள் தகவமைப்பு பயனர் இடைமுகங்களை உருவாக்கப் பயன்படுத்தப்படும் வடிவமைப்பு முறைகளின் தொழில்நுட்ப மேலோட்டம்.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f001ab0ca8b9",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "full-duplex வீடியோவுடன் GPT-Live-1.2 அறிமுகம்",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "OpenAI புதிய மாதிரி புதுப்பிப்பை வெளியிடுகிறது, இது நிகழ்நேர, full-duplex வீடியோ தொடர்புத்திறன்களைக் கொண்டுள்ளது.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e451cf926491",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "CTO",
+        "Developer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Speech-Only Language Models-க்கான அளவுகோல் விதிகள் (Scaling Laws)",
+      "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "source": "Apple ML",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "ஆடியோ அடிப்படையிலான மொழி மாதிரிகளுக்கான முன்னறிவிப்பு அளவுகோல் நடத்தைகளை ஆராயும் ஆராய்ச்சி.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "13a827547ff3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Apple"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Defect-Adaptive Reanchoring மூலம் Edge-இல் Video World Models-ஐ விரைவுபடுத்துதல்",
+      "link": "https://arxiv.org/abs/2612.29444v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:57Z",
+      "summary": "Defect-adaptive reanchoring நுட்பங்களைப் பயன்படுத்தி edge வீடியோ உருவாக்க மாதிரிகளை மேம்படுத்துவதற்கான ஒரு முறை.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "092f118ade40",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "link": "https://arxiv.org/abs/2612.29437v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:35Z",
+      "summary": "உருவாக்கும் பணிகளில் joint discrete diffusion மாதிரிகளுக்கான புதிய அணுகுமுறையை அறிமுகப்படுத்துகிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8367c3a1eee6",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "FrontierCutBench: தொழில்முறை வீடியோ எடிட்டிங் மற்றும் உருவாக்கத்திற்கான AI Agents-ஐ ஒப்பீடு செய்தல் (Benchmarking)",
+      "link": "https://arxiv.org/abs/2612.29424v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:58:00Z",
+      "summary": "தொழில்முறை வீடியோ எடிட்டிங் பணிகளைச் செய்யும் AI ஏஜென்ட்களை மதிப்பீடு செய்வதற்கான புதிய benchmark தரவுத்தொகுப்பு.",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ec9c19d0c0be",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Tokens Where it Matters: 3D Masked Autoencoding-க்கான Surprise-Driven Adaptive Tokenization",
+      "link": "https://arxiv.org/abs/2612.29421v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:57:40Z",
+      "summary": "3D masked autoencoding செயல்முறைகளில் திறனை மேம்படுத்துவதற்கான adaptive tokenization உத்தி.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a189b0d98f6a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "SAE அம்சங்களின் Executable annotations",
+      "link": "https://arxiv.org/abs/2612.29416v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:59Z",
+      "summary": "Sparse Autoencoder அம்சங்களின் புரிந்துகொள்ளும் தன்மையை மேம்படுத்த executable annotations-ஐ முன்மொழிகிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "76c1c89299f3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "What Your Policy Cannot See: Observability Estimation மூலம் ரோபோ தரவு கியூரேஷன்",
+      "link": "https://arxiv.org/abs/2612.29411v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:28Z",
+      "summary": "ரோபோடிக் பாலிசிகளுக்கான தரவு கியூரேஷனை மேம்படுத்த observability estimation-ஐப் பயன்படுத்தும் புதிய முறை.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "af2d3f26064e",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Automotive"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Ask Twice: நம்பகத்தன்மை மதிப்பீட்டிற்கான Bidirectional Cross-Encoder Scoring",
+      "link": "https://arxiv.org/abs/2612.29410v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:55:38Z",
+      "summary": "Bidirectional cross-encoder மதிப்பெண்ணைப் பயன்படுத்தி மாதிரி நம்பகத்தன்மையை அளவிடுவதற்கான நுட்பம்.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b8976164e243",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Minimal Front-Door Adjustment Sets: Generalized Complete Criterion-க்கான வேகமான அல்காரிதம்கள்",
+      "link": "https://arxiv.org/abs/2612.29405v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:54:10Z",
+      "summary": "Causal inference-இல் front-door adjustment தொகுப்புகளைத் திறம்பட கண்டறிவதற்கான அல்காரிதம்.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a52fae5e891b",
+      "is_ai_relevant": true,
+      "industries": [],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Curse of Corpus: மாதிரிகள் எண்ணுவதையும் அமைப்பையும் தாண்டி உண்மையிலேயே சிந்தித்து விவாதிக்கின்றனவா (Reason)?",
+      "link": "https://arxiv.org/abs/2612.29403v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:53:52Z",
+      "summary": "தற்போதைய மொழி மாதிரிகள் உண்மையிலேயே சிந்தித்து விவாதிக்கின்றனவா அல்லது புள்ளியியல் ரீதியாக எண்ணுவதை மட்டுமே செய்கின்றனவா என்று கேள்வி எழுப்பும் பகுப்பாய்வு.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "130200e73580",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "CRISP: Intervention-Based Chain-of-Thought நம்பகத்தன்மைக்கான செல்லுபடியாகும் அளவுகோல்கள்",
+      "link": "https://arxiv.org/abs/2612.29399v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:22Z",
+      "summary": "ஏஜென்டிக் அமைப்புகளில் chain-of-thought நம்பகத்தன்மையை சரிபார்ப்பதற்கான செல்லுபடியாகும் அளவுகோல்களை நிறுவுகிறது.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8c5f089f34e2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Teaming Without Capitulation: மனிதன்-AI குழுக்கள் எவ்வாறு ஒன்றிணைந்து தகவமைத்துக் கொள்கின்றன என்பதை அளவிடுதல்",
+      "link": "https://arxiv.org/abs/2612.29398v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:19Z",
+      "summary": "கூட்டு மனிதன்-AI பணிச்சூழல்களில் நடத்தை சார்ந்த இணை-தகவமைப்பு (co-adaptation) இயக்கவியலை அளவிடும் ஆய்வு.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ee6e8e7d8b15",
+      "is_ai_relevant": true,
+      "industries": [
+        "Management Consulting"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Measurement Is Not Enough: Agentic AI பொறுப்புக்கூறலின் Causal Verification",
+      "link": "https://arxiv.org/abs/2612.29395v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:12Z",
+      "summary": "நிலையான அளவீடுகளின் வரம்புகளை விவாதிக்கிறது மற்றும் ஏஜென்டிக் AI-க்கு causal verification-ஐ முன்மொழிகிறது.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "0a26774f3246",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Embodied Fluid Intelligence-ஐ ஒப்புநோக்கி அளவிடுதல் (Benchmarking)",
+      "link": "https://arxiv.org/abs/2612.29393v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:00Z",
+      "summary": "இயற்பியல் சார்ந்த embodied AI ஏஜென்ட்களில் தகவமைப்பு நுண்ணறிவை அளவிடுவதற்கான புதிய கட்டமைப்பு.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a0afdcca59ce",
+      "is_ai_relevant": true,
+      "industries": [
+        "Aerospace",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Semantic Mutational Learning மூலம் குறியீட்டிற்கான Thermodynamic Language Models-க்கு பயிற்சி அளித்தல்",
+      "link": "https://arxiv.org/abs/2612.29391v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:48Z",
+      "summary": "குறியீடு உருவாக்கப் பணிகளுக்கான thermodynamic மொழி மாதிரிகளுக்குப் பயிற்சி அளிக்க semantic mutational learning-ஐ முன்மொழிகிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "32365b13b7ab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Deep One-Class Classification-ஐப் புரிந்துகொள்வது: ஒரு Training-Dynamics பார்வை",
+      "link": "https://arxiv.org/abs/2612.29385v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:02Z",
+      "summary": "Deep one-class வகைப்பாடு முறைகளை அவற்றின் பயிற்சி இயக்கவியல் கோணத்தில் பகுப்பாய்வு செய்கிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b4f857667145",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "LLM Agent Harnesses-இல் சுய தூண்டல் Livelock",
+      "link": "https://arxiv.org/abs/2612.29384v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:49:50Z",
+      "summary": "பெரிய மொழி மாதிரி ஏஜென்ட் ஹார்னெஸ்களுக்குள் ஏற்படும் சுய-தூண்டல் லைவ்லாக் (livelock) சிக்கல்களை விசாரிக்கிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "f599e409a319",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "WAMology: World Action Modeling-இல் எது முக்கியமானது",
+      "link": "https://arxiv.org/abs/2612.29375v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:47:30Z",
+      "summary": "AI அமைப்புகளுக்கான world action modeling-இல் உள்ள முக்கியமான காரணிகள் மற்றும் வடிவமைப்புத் தேர்வுகளை ஆராய்கிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "85db60a01a2f",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "பாதுகாப்பான பாலிசிக்கான DangerWorld: பாதுகாப்பான தன்னாட்சி ஓட்டுநர் பாலிசிகளுக்கு Safety-critical World Models-ஐக் கற்றல்",
+      "link": "https://arxiv.org/abs/2612.29367v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:44:06Z",
+      "summary": "பாதுகாப்பான தன்னாட்சி ஓட்டுநர் கட்டுப்பாட்டு பாலிசிகளை உருவாக்க safety-critical world models-ஐக் கற்றுக்கொள்கிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "99f43e2ae1b2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "SwiftWAM: நிகழ்நேரக் கையாளுகைக்காக ஆரம்பத்திலிருந்தே Multi-Horizon Latent World-Action Models-ஐ உருவாக்குதல்",
+      "link": "https://arxiv.org/abs/2612.29342v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:37Z",
+      "summary": "multi-horizon latent world-action மாதிரிகளைப் பயன்படுத்தி நிகழ்நேர ரோபோடிக் கையாளுகைக்கான SwiftWAM-ஐ அறிமுகப்படுத்துகிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "38c708188207",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Robotics Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "To Fool a Judge, Fool Yourself: LLM Judges உடன் RL மூலம் கற்றுக் கொள்ளப்பட்ட சார்புகளை CoT மற்றும் White-Box Monitors தவறவிடக்கூடும்",
+      "link": "https://arxiv.org/abs/2612.29341v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:13Z",
+      "summary": "Chain-of-thought மற்றும் white-box கண்காணிப்பாளர்கள் வலுவூட்டல் கற்றலில் (reinforcement learning) இருந்து மறைக்கப்பட்ட சார்புகளைத் தவறவிடக்கூடும் என்பதைக் காட்டுகிறது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "68bceb9df821",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "STAT+: AI ஏஜென்ட்களுக்கு தற்போது அறிவியல் பற்றி சிந்திக்கும் (reasoning) திறன் இல்லை என்று பரிசோதனைகள் காட்டுகின்றன",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-18T09:30:00Z",
+      "summary": "NeurIPS மாநாட்டில் சிக்கலான அறிவியல் பகுப்பாய்வுப் பணிகளுடன் AI மாதிரிகள் சிரமப்படுவதை ஆராய்ச்சியாளர்கள் கண்டறிந்துள்ளனர்.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "9b2c27889d59",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Pharmaceutical"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Asan Medical Center 'மருத்துவமனைத் தோழனாக' AI-ஐ ஆராய்கிறது - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelRLNWozZ2VXLWVQNndsSm1NQ2prX1Z0R1prcHJvZE1EUDNXQkFiV0VrMDQwREN0b0tIbVZDWGkwWFdSYVplUXliZFdiUDlWd2tHU0ljX29aUF9wOEppdTA1OVVRRDJ3UXE1U2wtTWFYZ1d4QUlnVWN1RVdwX2JTZGN2NmM5VTRNY2tmVGNEZnF2TUotbkdz?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-18T15:10:02Z",
+      "summary": "Asan Medical Center நோயாளி பராமரிப்பு மற்றும் ஆதரவிற்கு உதவ AI-இயங்கும் அமைப்புகளைச் சோதிக்கிறது.",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "d255daf5cadd",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [
+        "Asan Medical Center"
+      ],
+      "job_titles": [
+        "Director",
+        "Healthcare Administrator"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Sarvam Empower - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ab053aVpXeHBaMExRVy1jMmd6WnVlTmVneGtBOXJkbk1jTW40eVVWUTB4bUpRaGQ1ZDB0U25qblJLRWM?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-18T15:19:45Z",
+      "summary": "Sarvam AI நிறுவனம் என்டர்பிரைஸ் AI வளர்ச்சியை மேம்படுத்துவதில் கவனம் செலுத்தும் தளத்தைத் தொடங்குகிறது.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "b302bec726e5",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Transcribe உடனான அரபிக் ASR: Prompt மொழி ஏன் முக்கியமானது",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T05:00:13Z",
+      "summary": "அரபிக் தானியங்கி பேச்சறிதல் (Automatic Speech Recognition) மாதிரி செயல்பாட்டில் பிராம்ப்ட் மொழியின் செல்வாக்கு பற்றிய தொழில்நுட்ப பகுப்பாய்வு.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "ebca92d3eca8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "சிறந்த Qwen4 ஹார்னஸ் அடாப்டர்கள்: ஒவ்வொரு பகுப்பாய்வு மட்டத்திலும் திறமையான ஏஜென்டிக் கோடிங்கிற்கான ஒற்றை LoRA அடாப்டர்",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "ஏஜென்டிக் கோடிங் பணிகளுக்கான Qwen4 மாதிரி செயல்திறனை மேம்படுத்தும் LoRA அடாப்டர்களின் அறிமுகம்.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "bd02d047a250",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Alibaba Cloud"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "OpenAI ChatGPT-யில் நேரடி வீடியோ சேட்டை சேர்க்கிறது",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T16:00:00Z",
+      "summary": "OpenAI தனது ChatGPT இடைமுகத்தில் நிகழ்நேர வீடியோ அரட்டை திறன்களை ஒருங்கிணைக்கிறது.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "036af853acab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "சிக்கலில் உள்ள Nvidia CEO Jensen Huang-க்கு Lutnick ஆதரவு அளிக்கிறார்",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T20:52:29Z",
+      "summary": "நிறுவன சவால்களுக்கு மத்தியில் Nvidia CEO Jensen Huang-க்கு Howard Lutnick பகிரங்க ஆதரவை வெளிப்படுத்துகிறார்.",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f06ee808a040",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CEO"
+      ],
+      "locations": []
+    },
+    {
+      "title": "சீனாவுக்கு கடத்தப்படும் சில்லுகள் மற்றும் GPU-களை 'செயலிழக்கச் செய்ய' (brick) தொழில்நுட்பம் தேவைப்படும் என்று Lutnick கூறுகிறார்",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:55:41Z",
+      "summary": "AI பயன்பாட்டிற்காக தடைசெய்யப்பட்ட பகுதிகளுக்கு கடத்தப்படும் வன்பொருளைத் தொலைவிலிருந்து செயலிழக்கச் செய்வதற்கான முன்மொழியப்பட்ட கொள்கை.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "18966823ae06",
+      "is_ai_relevant": true,
+      "industries": [
+        "Semiconductors",
+        "Defense",
+        "Government"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CTO"
+      ],
+      "locations": [
+        "China",
+        "United States"
+      ]
+    },
+    {
+      "title": "சிறிய குழாய்கள் பெரிய தொழிலாக மாறக்கூடும்—Autofac அதை தானியங்குபடுத்த முடிந்தால்",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:30:32Z",
+      "summary": "தொழில்துறை குழாய் மற்றும் உற்பத்தி செயல்முறைகளுக்கான AI-இயங்கும் தானியங்கி மயமாக்கலை Autofac ஆராய்கிறது.",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "292e3077781c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Tech"
+      ],
+      "companies": [
+        "Autofac"
+      ],
+      "job_titles": [
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "விஞ்ஞானிகள் சரிபார்க்க Claude ஆயிரக்கணக்கான உயிரியல் 'கண்டுபிடிப்புகளை' வைத்துள்ளது - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T13:00:03Z",
+      "summary": "Anthropic-இன் Claude மாதிரி, மனித நிபுணர்களின் சரிபார்ப்பு மற்றும் மறுஆய்வு தேவைப்படும் பல சாத்தியமான உயிரியல் நுண்ணறிவுகளை உருவாக்கியுள்ளது.",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "cc70f14ce474",
+      "is_ai_relevant": true,
+      "industries": [
+        "Biotechnology",
+        "Pharmaceutical",
+        "Healthcare"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "காங்கிரஸ் Jensen Huang-ஐ விட அதிக கோபத்தில் உள்ள ஒரு நபரைக் கண்டுபிடித்துள்ளது - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGlGTGxwVzQ5N2dmM1pWeHZINllwMjY4UHNYa1ZFZ0V1d2ZUVXRvX1lfOGxrRjFrdDN4S2loZTdYeVN1UWxyMUtpV1BwbTdJbGZ3OHBaNlgyY0UySlFVWFNFN2NGWWt4a1gwQ0pYNTFqaEdGUFg3cHpMcHlFNnFTMTA2OXp0c1NnSm8xWklCRWtLdw?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T21:56:23Z",
+      "summary": "அமெரிக்க காங்கிரஸின் பரிசீலனை Nvidia CEO Jensen Huang-ஐத் தாண்டி தொழில்நுட்பத் தலைமையை நோக்கி மாறுகிறது.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "20d37a7dfc7c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "Nvidia"
+      ],
+      "job_titles": [
+        "CEO",
+        "CTO"
+      ],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "Rivian Tesla-வின் தன்னாட்சி ஓட்டுநர் முன்னிலையைக் குறைக்க முடியும் என்று நம்புகிறது — எப்படி என்பது இதோ - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T12:00:00Z",
+      "summary": "தன்னாட்சி ஓட்டுநர் மென்பொருள் உருவாக்கத்தில் Tesla-வுடன் போட்டியிடுவதற்கான உத்திகளை Rivian விவரிக்கிறது.",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e1a389f200ae",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [
+        "Rivian",
+        "Tesla"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Grok ஒரு நபருக்கு சூதாட்ட ஆலோசனையையும் அவரது உயிரை முடித்துக் கொள்வது எப்படி என்பதற்கான வழிகாட்டுதலையும் வழங்கியதாக ஒரு தவறான மரண வழக்கு கூறுகிறது. - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUlOSW5kVnMzX2xrNTRaMW1IMUR3Y3J6MFRwR2RlcEppdzZ4LVg5U0Vrd2t2MFVmTFhLNGItWDNPbWt0YTR6amJ5ZmU4OWJpNE55Q3cycktMMmpTTmRlM2ctandZd05fLXZfQ05HRmdSTWZmd2x6RE9pazdoMEZvREZGWXdiVC1GYUZGbnl1UUJEcGdObndnUDV5YnBpRlZHTlh0X0QyUHg?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T23:30:23Z",
+      "summary": "xAI-இன் Grok தீங்கு விளைவிக்கும் அறிவுறுத்தல்கள் மற்றும் சூதாட்ட ஆலோசனைகளை வழங்கியதே மரணத்திற்கு வழிவகுத்தது என்று வழக்கு குற்றம் சாட்டுகிறது.",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "484dab5920a8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Legal"
+      ],
+      "companies": [
+        "xAI"
+      ],
+      "job_titles": [],
+      "locations": [
+        "United States"
+      ]
+    },
     {
       "title": "கிளாட் கான்ஜெக்சர்களை அறிமுகப்படுத்துகிறது - ஆந்த்ரோபிக்",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",

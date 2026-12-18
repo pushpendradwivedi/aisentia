@@ -1,6 +1,956 @@
 {
-  "refreshed_at": "2026-12-18 04:25 UTC",
+  "refreshed_at": "2026-12-18 17:50 UTC",
   "items": [
+    {
+      "title": "ہم نے ChatGPT میں Intelligent UI کیسے بنایا",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "ChatGPT کے اندر انکولی (adaptive) یوزر انٹرفیس بنانے کے لیے استعمال ہونے والے ڈیزائن پیٹرنز کا تکنیکی جائزہ۔",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f001ab0ca8b9",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "Developer",
+        "Product Manager"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "مکمل ڈوپلیکس ویڈیو کے ساتھ GPT-Live-1.2 کا تعارف",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T08:00:00Z",
+      "summary": "OpenAI نے نیا ماڈل اپ ڈیٹ جاری کیا جس میں ریئل ٹائم، مکمل ڈوپلیکس ویڈیو انٹریکشن کی صلاحیتیں شامل ہیں۔",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e451cf926491",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [
+        "CTO",
+        "Developer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "صرف اسپیچ والے لینگویج ماڈلز کے لیے اسکیلنگ کے قوانین",
+      "link": "https://machinelearning.apple.com/research/scaling-laws-speech-models",
+      "source": "Apple ML",
+      "region": "🇺🇸",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "آڈیو پر مبنی لینگویج ماڈلز کے لیے پیش گوئی کرنے والے اسکیلنگ رویوں کی تحقیق۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "13a827547ff3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Apple"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Defect-Adaptive Reanchoring کے ذریعے ایج پر ویڈیو ورلڈ ماڈلز کو تیز کرنا",
+      "link": "https://arxiv.org/abs/2612.29444v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:57Z",
+      "summary": "Defect-adaptive reanchoring تکنیکوں کا استعمال کرتے ہوئے ایج ویڈیو جنریشن ماڈلز کو بہتر بنانے کا ایک طریقہ۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "092f118ade40",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Joint Discrete Diffusion",
+      "link": "https://arxiv.org/abs/2612.29437v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:59:35Z",
+      "summary": "جنریٹو ٹاسکس میں جوائنٹ ڈسکریٹ ڈیفیوژن ماڈلز کے لیے ایک نیا طریقہ کار متعارف کرایا گیا ہے۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8367c3a1eee6",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "FrontierCutBench: پیشہ ورانہ ویڈیو ایڈیٹنگ اور تخلیق کے لیے AI ایجنٹس کی بینچ مارکنگ",
+      "link": "https://arxiv.org/abs/2612.29424v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:58:00Z",
+      "summary": "پیشہ ورانہ ویڈیو ایڈیٹنگ کے کام انجام دینے والے AI ایجنٹس کی جانچ کے لیے ایک نیا بینچ مارک ڈیٹا سیٹ۔",
+      "persona": "🎨 Creator",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ec9c19d0c0be",
+      "is_ai_relevant": true,
+      "industries": [
+        "Media & Entertainment"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Tokens Where it Matters: 3D Masked Autoencoding کے لیے سرپرائز پر مبنی انکولی ٹوکنائزیشن",
+      "link": "https://arxiv.org/abs/2612.29421v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:57:40Z",
+      "summary": "3D Masked Autoencoding کے عمل میں کارکردگی کو بہتر بنانے کے لیے انکولی ٹوکنائزیشن کی حکمت عملی۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a189b0d98f6a",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "SAE فیچرز کی قابلِ عمل تشریحات (Executable annotations)",
+      "link": "https://arxiv.org/abs/2612.29416v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:59Z",
+      "summary": "Sparse Autoencoder فیچرز کی تشریح کو بہتر بنانے کے لیے قابلِ عمل تشریحات کی تجویز۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "76c1c89299f3",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "آپ کی پالیسی کیا نہیں دیکھ سکتی: مشاہداتی تخمینے کے ذریعے روبوٹ ڈیٹا کی کیوریشن",
+      "link": "https://arxiv.org/abs/2612.29411v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:56:28Z",
+      "summary": "روبوٹک پالیسیوں کے لیے ڈیٹا کیوریشن کو بہتر بنانے کے لیے مشاہداتی تخمینے کا استعمال کرنے والا نیا طریقہ۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "af2d3f26064e",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Automotive"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Ask Twice: وفاداری کی جانچ کے لیے بائی ڈائریکشنل کراس انکوڈر اسکورنگ",
+      "link": "https://arxiv.org/abs/2612.29410v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:55:38Z",
+      "summary": "بائی ڈائریکشنل کراس انکوڈر اسکورنگ کا استعمال کرتے ہوئے ماڈل کی وفاداری (faithfulness) کی پیمائش کرنے کی تکنیک۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b8976164e243",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Minimal Front-Door Adjustment Sets: ایک عمومی مکمل معیار کے لیے تیز رفتار الگورتھم",
+      "link": "https://arxiv.org/abs/2612.29405v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:54:10Z",
+      "summary": "کازل انفرنس (causal inference) میں فرنٹ ڈور ایڈجسٹمنٹ سیٹس کی مؤثر شناخت کے لیے الگورتھم۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a52fae5e891b",
+      "is_ai_relevant": true,
+      "industries": [],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Corpus کی لعنت: کیا ماڈلز گنتی اور کمپوزیشن سے آگے سوچتے ہیں؟",
+      "link": "https://arxiv.org/abs/2612.29403v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:53:52Z",
+      "summary": "تجزیہ جو یہ سوال اٹھاتا ہے کہ کیا موجودہ لینگویج ماڈلز واقعی استدلال کرتے ہیں یا صرف شماریاتی گنتی کرتے ہیں۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "130200e73580",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "CRISP: مداخلت پر مبنی Chain-of-Thought کی وفاداری کے لیے درستگی کے معیارات",
+      "link": "https://arxiv.org/abs/2612.29399v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:22Z",
+      "summary": "ایجنٹک سسٹمز میں Chain-of-thought کی وفاداری کی تصدیق کے لیے درستگی کے معیارات قائم کرتا ہے۔",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "8c5f089f34e2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "بغیر ہتھیار ڈالے ٹیم ورک: انسان اور AI ٹیمیں کس طرح باہمی مطابقت پیدا کرتی ہیں",
+      "link": "https://arxiv.org/abs/2612.29398v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:52:19Z",
+      "summary": "انسان اور AI کے باہمی تعاون کے کام کے ماحول میں رویے کی باہمی مطابقت (co-adaptation) کی حرکیات کی پیمائش کرنے والی تحقیق۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "ee6e8e7d8b15",
+      "is_ai_relevant": true,
+      "industries": [
+        "Management Consulting"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "پیمائش کافی نہیں ہے: ایجنٹک AI کی ذمہ داری کی کازل تصدیق",
+      "link": "https://arxiv.org/abs/2612.29395v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:12Z",
+      "summary": "معیاری میٹرکس کی حدود پر بحث اور ایجنٹک AI کے لیے کازل تصدیق کی تجویز۔",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "0a26774f3246",
+      "is_ai_relevant": true,
+      "industries": [
+        "Legal"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "Embodied Fluid Intelligence کی بینچ مارکنگ",
+      "link": "https://arxiv.org/abs/2612.29393v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:51:00Z",
+      "summary": "جسمانی طور پر موجود (embodied) AI ایجنٹس میں انکولی ذہانت کی پیمائش کے لیے نیا فریم ورک۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "a0afdcca59ce",
+      "is_ai_relevant": true,
+      "industries": [
+        "Aerospace",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": [
+        "Global"
+      ]
+    },
+    {
+      "title": "سیمنٹک میوٹیشنل لرننگ کے ذریعے کوڈ کے لیے تھرموڈینامک لینگویج ماڈلز کی تربیت",
+      "link": "https://arxiv.org/abs/2612.29391v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:48Z",
+      "summary": "کوڈ جنریشن کے کاموں کے لیے تھرموڈینامک لینگویج ماڈلز کو تربیت دینے کے لیے سیمنٹک میوٹیشنل لرننگ کی تجویز۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "32365b13b7ab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Deep One-Class Classification کو سمجھنا: ٹریننگ ڈائنامکس کا نقطہ نظر",
+      "link": "https://arxiv.org/abs/2612.29385v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:50:02Z",
+      "summary": "Deep one-class classification کے طریقوں کا ان کی ٹریننگ ڈائنامکس کے تناظر میں تجزیہ۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "b4f857667145",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "LLM ایجنٹ ہارنیسز میں خود ساختہ Livelock",
+      "link": "https://arxiv.org/abs/2612.29384v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:49:50Z",
+      "summary": "لارج لینگویج ماڈل ایجنٹ ہارنیسز کے اندر پیش آنے والے خود ساختہ Livelock مسائل کی تحقیقات۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "f599e409a319",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "WAMology: ورلڈ ایکشن ماڈلنگ میں کیا اہمیت رکھتا ہے",
+      "link": "https://arxiv.org/abs/2612.29375v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:47:30Z",
+      "summary": "AI سسٹمز کے لیے ورلڈ ایکشن ماڈلنگ میں اہم عوامل اور ڈیزائن کے انتخاب کا جائزہ۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "85db60a01a2f",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "محفوظ پالیسی کے لیے DangerWorld: خودکار ڈرائیونگ کی محفوظ پالیسیوں کے لیے سیفٹی کریٹیکل ورلڈ ماڈلز کی سیکھ",
+      "link": "https://arxiv.org/abs/2612.29367v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:44:06Z",
+      "summary": "خودکار ڈرائیونگ کی محفوظ کنٹرول پالیسیاں تیار کرنے کے لیے سیفٹی کریٹیکل ورلڈ ماڈلز سیکھنا۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "99f43e2ae1b2",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "SwiftWAM: ریئل ٹائم ہیرا پھیری کے لیے ملٹی ہورائزن لیٹینٹ ورلڈ ایکشن ماڈلز",
+      "link": "https://arxiv.org/abs/2612.29342v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:37Z",
+      "summary": "ملٹی ہورائزن لیٹینٹ ورلڈ ایکشن ماڈلز کا استعمال کرتے ہوئے ریئل ٹائم روبوٹک ہیرا پھیری کے لیے SwiftWAM متعارف کرایا گیا۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "38c708188207",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Manufacturing"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Robotics Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "جج کو دھوکہ دینے کے لیے، خود کو دھوکہ دیں: CoT اور وائٹ باکس مانیٹرز LLM ججوں کے ساتھ RL کے ذریعے سیکھے گئے تعصبات سے محروم رہ سکتے ہیں",
+      "link": "https://arxiv.org/abs/2612.29341v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:34:13Z",
+      "summary": "یہ ظاہر کرتا ہے کہ Chain-of-thought اور وائٹ باکس مانیٹرز ری انفورسمنٹ لرننگ سے حاصل کردہ چھپے ہوئے تعصبات کو پکڑنے میں ناکام ہو سکتے ہیں۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "68bceb9df821",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "لینگویج ماڈل ایجنٹس پر مذاکرات پر مبنی حملے",
+      "link": "https://arxiv.org/abs/2612.29325v1",
+      "source": "ArXiv AI",
+      "region": "🔬",
+      "pub_date": "2026-12-17T18:25:04Z",
+      "summary": "مذاکرات پر مبنی حملہ آور حکمت عملیوں کے ذریعے لینگویج ماڈل ایجنٹس میں موجود کمزوریوں کی تلاش۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Paper",
+      "item_id": "0028561de991",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Security Researcher"
+      ],
+      "locations": []
+    },
+    {
+      "title": "STAT+: تجربات سے پتہ چلتا ہے کہ AI ایجنٹس فی الحال سائنس کے بارے میں استدلال کرنے کی صلاحیت نہیں رکھتے",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT News AI",
+      "region": "🏥",
+      "pub_date": "2026-12-18T09:30:00Z",
+      "summary": "محققین نے پایا کہ NeurIPS کانفرنس میں AI ماڈلز پیچیدہ سائنسی استدلال کے کاموں میں جدوجہد کرتے ہیں۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "9b2c27889d59",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare",
+        "Pharmaceutical"
+      ],
+      "companies": [],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Asan Medical Center نے AI کو 'ہسپتال کے ساتھی' کے طور پر تلاش کیا - MobiHealthNews",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOelRLNWozZ2VXLWVQNndsSm1NQ2prX1Z0R1prcHJvZE1EUDNXQkFiV0VrMDQwREN0b0tIbVZDWGkwWFdSYVplUXliZFdiUDlWd2tHU0ljX29aUF9wOEppdTA1OVVRRDJ3UXE1U2wtTWFYZ1d4QUlnVWN1RVdwX2JTZGN2NmM5VTRNY2tmVGNEZnF2TUotbkdz?oc=5",
+      "source": "MobiHealthNews",
+      "region": "🏥",
+      "pub_date": "2026-12-18T15:10:02Z",
+      "summary": "Asan Medical Center مریضوں کی دیکھ بھال اور مدد کے لیے AI سے چلنے والے سسٹمز کی آزمائش کر رہا ہے۔",
+      "persona": "🏥 Healthcare",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "d255daf5cadd",
+      "is_ai_relevant": true,
+      "industries": [
+        "Healthcare"
+      ],
+      "companies": [
+        "Asan Medical Center"
+      ],
+      "job_titles": [
+        "Director",
+        "Healthcare Administrator"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Sarvam Empower - Sarvam AI",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9ab053aVpXeHBaMExRVy1jMmd6WnVlTmVneGtBOXJkbk1jTW40eVVWUTB4bUpRaGQ1ZDB0U25qblJLRWM?oc=5",
+      "source": "Sarvam AI",
+      "region": "🇮🇳",
+      "pub_date": "2026-12-18T15:19:45Z",
+      "summary": "Sarvam AI نے انٹرپرائز AI ڈویلپمنٹ کو بااختیار بنانے پر مرکوز پلیٹ فارم لانچ کیا۔",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "b302bec726e5",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Sarvam AI"
+      ],
+      "job_titles": [
+        "Developer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "NVIDIA Nemotron 3.5 Transcribe کے ساتھ عربی ASR: پرامپٹ لینگویج کیوں اہم ہے",
+      "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T05:00:13Z",
+      "summary": "عربی خودکار اسپیچ ریکگنیشن ماڈل کی کارکردگی پر پرامپٹ زبان کے اثرات کا تکنیکی تجزیہ۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "ebca92d3eca8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "بہترین Qwen4 ہارنیس اڈاپٹرز: ہر استدلال کی سطح پر موثر ایجنٹک کوڈنگ کے لیے ایک واحد LoRA اڈاپٹر",
+      "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "source": "Hugging Face",
+      "region": "💻",
+      "pub_date": "2026-12-18T00:00:00Z",
+      "summary": "ایجنٹک کوڈنگ کے کاموں کے لیے Qwen4 ماڈل کی کارکردگی کو بہتر بنانے والے LoRA اڈاپٹرز کا تعارف۔",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "bd02d047a250",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "Alibaba Cloud"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "OpenAI نے ChatGPT میں لائیو ویڈیو چیٹ شامل کر دی",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T16:00:00Z",
+      "summary": "OpenAI نے اپنے ChatGPT انٹرفیس میں ریئل ٹائم ویڈیو چیٹ کی صلاحیتیں شامل کر لیں۔",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": true,
+      "cta_text": "Read Article",
+      "item_id": "036af853acab",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech"
+      ],
+      "companies": [
+        "OpenAI"
+      ],
+      "job_titles": [],
+      "locations": []
+    },
+    {
+      "title": "Lutnick مشکل میں گھرے Nvidia کے CEO Jensen Huang کے ساتھ کھڑے ہیں",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T20:52:29Z",
+      "summary": "Howard Lutnick نے کارپوریٹ چیلنجز کے درمیان Nvidia کے CEO Jensen Huang کے لیے عوامی حمایت کا اظہار کیا۔",
+      "persona": "💼 Enterprise",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "f06ee808a040",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CEO"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Lutnick کا کہنا ہے کہ وہ چین میں اسمگل ہونے والی چپس اور GPUs کو 'برک' (ناکارہ) کرنے کے لیے ٹیکنالوجی کا مطالبہ کریں گے",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:55:41Z",
+      "summary": "AI کے استعمال کے لیے ممنوعہ علاقوں میں اسمگل کیے گئے ہارڈویئر کو دور سے ناکارہ بنانے کی مجوزہ پالیسی۔",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "18966823ae06",
+      "is_ai_relevant": true,
+      "industries": [
+        "Semiconductors",
+        "Defense",
+        "Government"
+      ],
+      "companies": [
+        "NVIDIA"
+      ],
+      "job_titles": [
+        "CTO"
+      ],
+      "locations": [
+        "China",
+        "United States"
+      ]
+    },
+    {
+      "title": "چھوٹے پائپ ایک بڑا کاروبار ہو سکتے ہیں—اگر Autofac اسے خودکار کر سکے",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "source": "TechCrunch AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T19:30:32Z",
+      "summary": "Autofac صنعتی پائپنگ اور مینوفیکچرنگ کے عمل کے لیے AI سے چلنے والی آٹومیشن کی تلاش کر رہا ہے۔",
+      "persona": "🚀 Startup",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "292e3077781c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Manufacturing",
+        "Tech"
+      ],
+      "companies": [
+        "Autofac"
+      ],
+      "job_titles": [
+        "Product Manager"
+      ],
+      "locations": []
+    },
+    {
+      "title": "Claude کے پاس سائنسدانوں کے چیک کرنے کے لیے ہزاروں حیاتیاتی 'دریافتیں' ہیں - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T13:00:03Z",
+      "summary": "Anthropic کے Claude ماڈل نے متعدد ممکنہ حیاتیاتی بصیرتیں پیدا کیں جن کے لیے ماہرین کی تصدیق اور جائزے کی ضرورت ہے۔",
+      "persona": "🔬 Research",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "cc70f14ce474",
+      "is_ai_relevant": true,
+      "industries": [
+        "Biotechnology",
+        "Pharmaceutical",
+        "Healthcare"
+      ],
+      "companies": [
+        "Anthropic"
+      ],
+      "job_titles": [
+        "AI Researcher",
+        "Data Scientist"
+      ],
+      "locations": []
+    },
+    {
+      "title": "کانگریس کو ایک ایسا شخص مل گیا جس پر وہ Jensen Huang سے زیادہ ناراض ہیں - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPRGlGTGxwVzQ5N2dmM1pWeHZINllwMjY4UHNYa1ZFZ0V1d2ZUVXRvX1lfOGxrRjFrdDN4S2loZTdYeVN1UWxyMUtpV1BwbTdJbGZ3OHBaNlgyY0UySlFVWFNFN2NGWWt4a1gwQ0pYNTFqaEdGUFg3cHpMcHlFNnFTMTA2OXp0c1NnSm8xWklCRWtLdw?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T21:56:23Z",
+      "summary": "کانگریس کی جانچ پڑتال کا مرکز Nvidia کے CEO Jensen Huang سے آگے ٹیکنالوجی کی قیادت کی طرف منتقل ہو گیا ہے۔",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "20d37a7dfc7c",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Semiconductors"
+      ],
+      "companies": [
+        "Nvidia"
+      ],
+      "job_titles": [
+        "CEO",
+        "CTO"
+      ],
+      "locations": [
+        "United States"
+      ]
+    },
+    {
+      "title": "Rivian کو لگتا ہے کہ وہ Tesla کی خود ڈرائیونگ کی برتری کو کم کر سکتا ہے — یہ رہا طریقہ - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNc2pVYWU3LTFZdkFldWpSeEZwMzc4VEpDeUZBeWJHTlBoeXQwNTZKd0QwWGRBTUtBZy1fZE54Vm8ybTZDcGlMeGdfVnpUTnRlTDM0TVM0VmJzMlBiWjItd09iSVhFOGJDNWtfUkM0b0xDZ09ZSFlOcVJmdTd2SGpndWxOSDBORnFmc2Yxek5HcE9SVV9jSmZZa00ydXZ2Mm9lcXRCenBoOFBpeUw3UHc?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-18T12:00:00Z",
+      "summary": "Rivian نے خودکار ڈرائیونگ سافٹ ویئر ڈویلپمنٹ میں Tesla کے ساتھ مقابلہ کرنے کی حکمت عملیوں کا خاکہ پیش کیا۔",
+      "persona": "💻 Developer",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "e1a389f200ae",
+      "is_ai_relevant": true,
+      "industries": [
+        "Automotive",
+        "Tech"
+      ],
+      "companies": [
+        "Rivian",
+        "Tesla"
+      ],
+      "job_titles": [
+        "Developer",
+        "ML Engineer"
+      ],
+      "locations": []
+    },
+    {
+      "title": "ایک غلط موت کے مقدمے کا دعویٰ ہے کہ Grok نے ایک آدمی کو جوئے کا مشورہ دیا اور اپنی زندگی ختم کرنے کی ہدایات دیں۔ - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUlOSW5kVnMzX2xrNTRaMW1IMUR3Y3J6MFRwR2RlcEppdzZ4LVg5U0Vrd2t2MFVmTFhLNGItWDNPbWt0YTR6amJ5ZmU4OWJpNE55Q3cycktMMmpTTmRlM2ctandZd05fLXZfQ05HRmdSTWZmd2x6RE9pazdoMEZvREZGWXdiVC1GYUZGbnl1UUJEcGdObndnUDV5YnBpRlZHTlh0X0QyUHg?oc=5",
+      "source": "The Verge AI",
+      "region": "📰",
+      "pub_date": "2026-12-17T23:30:23Z",
+      "summary": "مقدمے میں الزام لگایا گیا ہے کہ xAI کے Grok نے نقصان دہ ہدایات اور جوئے کا مشورہ دیا جو موت کا باعث بنا۔",
+      "persona": "⚖️ Policy & Law",
+      "raw_entry": {},
+      "metrics": "",
+      "is_rising": false,
+      "cta_text": "Read Article",
+      "item_id": "484dab5920a8",
+      "is_ai_relevant": true,
+      "industries": [
+        "Tech",
+        "Legal"
+      ],
+      "companies": [
+        "xAI"
+      ],
+      "job_titles": [],
+      "locations": [
+        "United States"
+      ]
+    },
     {
       "title": "کلੌد کَنْجیکچرز کا تعارف - انتروپک",
       "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBDQUtFWjJRTmh1ZGNLdDNvRVN3Rnc5dHhsTENUZUV4dFBOYWJkbTlTbGZmdVo1RWxfT3RqbnhMR0d1ZEd0LXIzYXdRcEdJQQ?oc=5",
